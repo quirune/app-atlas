@@ -1,0 +1,323 @@
+{
+  "date": "2026-12-13",
+  "markets": {
+    "us": "米国",
+    "kr": "韓国",
+    "gb": "英国",
+    "de": "ドイツ",
+    "tw": "台湾",
+    "fr": "フランス",
+    "jp": "日本"
+  },
+  "charts": {
+    "us": [
+      "Duolingo",
+      "Learna",
+      "Toca Boca World",
+      "Deepstash",
+      "Imprint",
+      "Google Classroom",
+      "Gauth",
+      "Lingokids",
+      "Keyla",
+      "Canvas",
+      "Knowunity",
+      "ParentSquare",
+      "Kahoot!",
+      "Gizmo",
+      "Quizlet",
+      "HelloTalk",
+      "Simply Piano",
+      "PowerSchool Mobile",
+      "Solvely",
+      "Elevate"
+    ],
+    "kr": [
+      "Duolingo",
+      "운전면허 PLUS",
+      "오르조",
+      "헤이링",
+      "유니로드",
+      "말해보카",
+      "한국장학재단",
+      "열품타",
+      "Speak",
+      "코참패스",
+      "HelloTalk",
+      "산타",
+      "랭플릭스",
+      "AIアバター英会話",
+      "Dotty",
+      "족보닷컴",
+      "트니트니",
+      "김과외",
+      "대성마이맥 Player",
+      "유니브 AI"
+    ],
+    "gb": [
+      "Duolingo",
+      "Arbor Parent App",
+      "Deepstash",
+      "MyChildAtSchool",
+      "Imprint",
+      "British Museum Audio",
+      "Kahoot!",
+      "ClassDojo",
+      "Elevate",
+      "Spark",
+      "Toca Boca World",
+      "Gizmo",
+      "Driving Theory Test Kit | RAC",
+      "Learna",
+      "Solvely",
+      "Famly",
+      "Praktika",
+      "Impulse",
+      "Stellarium Mobile",
+      "Driving Theory Test 2027 Kit"
+    ],
+    "de": [
+      "Duolingo",
+      "Knowunity",
+      "ANTON",
+      "Kahoot!",
+      "Untis",
+      "Zeno Study",
+      "Praktika",
+      "Babbel",
+      "Fahren Lernen",
+      "IServ",
+      "Astra AI",
+      "Deengo",
+      "Toca Boca World",
+      "Busuu",
+      "Quizlet",
+      "Loora",
+      "Yuno",
+      "ClickClickDrive",
+      "Simply Piano",
+      "Schulmanager Online"
+    ],
+    "tw": [
+      "Duolingo",
+      "Epop",
+      "刷刷庫",
+      "LeapAhead",
+      "死神單字",
+      "Widget Vocabulary",
+      "Amiko",
+      "26秒",
+      "Lingo AI",
+      "單字庫",
+      "ListenLeap",
+      "NTJ",
+      "Readle",
+      "Tadoku",
+      "Speak",
+      "Star Walk 2 Plus",
+      "Falou",
+      "泡麵家親子股海",
+      "零鴨蛋",
+      "Daily Kanji"
+    ],
+    "fr": [
+      "Duolingo",
+      "Wilgo",
+      "Stych",
+      "PRONOTE",
+      "Papillon",
+      "Kahoot!",
+      "Ornikar",
+      "Proust",
+      "Flashring",
+      "Knowunity",
+      "Nomad Education",
+      "Kopilote",
+      "En Voiture Simone",
+      "Mon compte formation",
+      "Praktika",
+      "Français sans Fautes",
+      "Learna",
+      "Codes Rousseau Élève",
+      "Code de la Route & Permis 2027",
+      "Deengo"
+    ],
+    "jp": [
+      "Duolingo",
+      "N-LINE",
+      "モチタン",
+      "Memora Q",
+      "Speak",
+      "モチスピ",
+      "英語の友",
+      "BigBean",
+      "abceed",
+      "mikan",
+      "DrivIT2",
+      "Studyplus",
+      "HelloTalk",
+      "prism",
+      "ごっこランド",
+      "すぐーる",
+      "Simply Piano",
+      "Astra AI",
+      "ターゲットの友",
+      "Langaku"
+    ]
+  },
+  "notes": [
+    [
+      "米国・英国",
+      "短時間で知識を得る",
+      "DeepstashとImprintが両市場の上位5位。視覚的・短時間の学習体験に注目。"
+    ],
+    [
+      "韓国",
+      "試験対策と学習管理",
+      "오르조（過去問演習）、열품타（学習記録）、랭플릭스（短尺動画語学）が上位20位に登場。"
+    ],
+    [
+      "ドイツ・フランス",
+      "AI学習と学校連携",
+      "Knowunityが両市場で上位10位。学校関連アプリも多い。"
+    ],
+    [
+      "台湾",
+      "語彙・語学の多様化",
+      "Epop、Widget Vocabulary、Amiko、26秒など、語彙や会話に特化した製品が上位。"
+    ]
+  ],
+  "apps": [
+    {
+      "n": "Gizmo",
+      "id": "1610516671",
+      "market": "us",
+      "cat": "暗記・復習",
+      "rating": 4.8,
+      "count": 20000,
+      "summary": "教材をAIでカードや問題に変換し、間隔反復とゲーム要素を組み合わせて復習する。",
+      "good": [
+        "写真から多様な問題を作れる点",
+        "カード作成時間の短縮"
+      ],
+      "bad": [
+        "画像の読み込み速度への不満",
+        "Ankiと比べた想起練習への改善要望"
+      ],
+      "evidence": "米国ストア掲載レビュー2件（5月20日・2024年12月31日）",
+      "idea": "高速な教材取り込みと、自由度の高い復習方式の両立。"
+    },
+    {
+      "n": "Knowt",
+      "id": "6463744184",
+      "market": "us",
+      "cat": "暗記・復習",
+      "rating": 4.7,
+      "count": 12000,
+      "summary": "ノート・PDF・動画からカードや模試を作成し、複数の出題形式で学べる。",
+      "good": [
+        "選択式から記述式へ進む出題設計",
+        "入力ミスを考慮した採点"
+      ],
+      "bad": [
+        "過去にXP・連続記録の通知が学習を妨げたとの指摘（同レビューによれば修正済み）"
+      ],
+      "evidence": "米国ストア掲載レビュー1件（2024年8月25日）",
+      "idea": "ゲーミフィケーションを学習の邪魔にならない形で実装する。"
+    },
+    {
+      "n": "StudyFetch",
+      "id": "6663574866",
+      "market": "us",
+      "cat": "AI学習支援",
+      "rating": 4.8,
+      "count": 16000,
+      "summary": "講義資料をノート・問題・カードに変換し、対話型AIと学習計画を提供する。",
+      "good": [
+        "個々の学習スタイルに合わせられるとの評価",
+        "学習の楽しさ"
+      ],
+      "bad": [
+        "図解教材の強化要望",
+        "数学・物理・化学の演習問題生成への改善要望"
+      ],
+      "evidence": "米国ストア掲載レビュー1件（7月29日、年表示なし）",
+      "idea": "理系科目の途中式や図解を重視した教材生成。開発者は対話機能による画像生成も案内している。"
+    },
+    {
+      "n": "LingQ",
+      "id": "379385811",
+      "market": "us",
+      "cat": "語学",
+      "rating": 4.7,
+      "count": 11000,
+      "summary": "実際の記事や音声・動画を読み聞きし、語彙の記録と復習につなげるイマージョン学習。",
+      "good": [
+        "好みの実素材を学習教材にできる",
+        "実際の文脈で語彙や文法に触れられる"
+      ],
+      "bad": [
+        "未知の文字体系を学び始める完全初心者には難しいとの指摘"
+      ],
+      "evidence": "米国ストア掲載レビュー1件（2024年11月24日）",
+      "idea": "文字・基礎語彙の導入から実素材へ移行する学習導線。"
+    },
+    {
+      "n": "Migaku",
+      "id": "1664096855",
+      "market": "us",
+      "cat": "語学",
+      "rating": 4.4,
+      "count": 395,
+      "summary": "動画字幕や読書から音声付きカードを生成する、実素材中心の語学学習。機能利用には有料契約が必要。",
+      "good": [
+        "字幕などからカードを作る利便性",
+        "基礎学習からイマージョンに移行する構成"
+      ],
+      "bad": [
+        "2024年時点の音声不具合報告",
+        "2024年時点のオフライン対応要望"
+      ],
+      "evidence": "米国ストア掲載レビュー2件（2024年1月25日・5月31日）",
+      "idea": "通信なしで学習を続けられるローカル優先設計。現行版での解消状況は未確認。"
+    },
+    {
+      "n": "Study Bunny",
+      "id": "1478345385",
+      "market": "us",
+      "cat": "学習管理",
+      "rating": 4.7,
+      "count": 22000,
+      "summary": "勉強時間を計測してコインを獲得し、うさぎや部屋を装飾する集中支援アプリ。",
+      "good": [
+        "報酬が集中・記録を続ける動機になる",
+        "かわいいキャラクターのカスタマイズ"
+      ],
+      "bad": [
+        "バックグラウンドのタイマー動作への不満",
+        "音楽を解放する必要があるとの指摘"
+      ],
+      "evidence": "米国ストア掲載レビュー2件（10月15日・16日、年表示なし）",
+      "idea": "学習時間と報酬を連動させつつタイマーの信頼性を確保する。"
+    },
+    {
+      "n": "열품타",
+      "id": "1441909643",
+      "market": "kr",
+      "cat": "学習管理",
+      "rating": 4.5,
+      "count": 50000,
+      "summary": "科目別タイマー、学習時間の自動記録、グループのリアルタイム勉強状況を組み合わせる韓国の学習管理アプリ。",
+      "good": [
+        "同じ学校の利用者の学習状況を見られる",
+        "長期利用者がタイマーを習慣化"
+      ],
+      "bad": [
+        "更新後の操作の複雑化・タスク順序への不満",
+        "タイマー表示の変更、許可アプリと停止動作への不満"
+      ],
+      "evidence": "韓国ストア掲載レビュー3件（2025年8月20日ほか）",
+      "idea": "基本操作を維持したまま新機能を追加し、学習計測を中断させない。"
+    }
+  ]
+}
