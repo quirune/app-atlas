@@ -345,6 +345,16 @@
       "シンガポール",
       "多言語学習と知識カード",
       "AI会話・アラビア語・日本語学習・短時間の知識学習が同じチャートに登場。"
+    ],
+    [
+      "レビュー横断観察",
+      "ゲーム化と想起のバランス",
+      "Lingo Legendのレビューでは継続の楽しさが好評な一方、選択式で正解しても自力で想起できないとの指摘がある。"
+    ],
+    [
+      "レビュー横断観察",
+      "買い切りとシンプルな操作",
+      "Notefulでは買い切りが評価され、Brainscape・Spaceでは教材管理や取り込みの自由度への改善要望が見られた。"
     ]
   ],
   "apps": [
@@ -623,12 +633,20 @@
       "rating": 4.8,
       "count": 22000,
       "pricing": "価格未確認",
-      "idea": "機能・料金・レビューを追加調査する候補。",
-      "good": [],
-      "bad": [],
-      "evidence": "各国App Storeの公開製品説明・掲載情報（2026-12-13）",
-      "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id442415567"
+      "idea": "教材移行・デッキの分割統合を優先する。",
+      "good": [
+        "理解度の自己評価と複数端末の同期",
+        "シンプルなUI"
+      ],
+      "bad": [
+        "デッキの分割・統合が難しい",
+        "Anki利用者とのカード共有を改善してほしい"
+      ],
+      "evidence": "米国App Store：8月25日・5月11日の掲載レビュー2件（年表示なし）。2026-12-13閲覧",
+      "reviewStatus": "reviewed",
+      "source": "https://apps.apple.com/us/app/id442415567",
+      "reviewSource": "https://apps.apple.com/us/app/id442415567?see-all=reviews",
+      "reviewedAt": "2026-12-13"
     },
     {
       "n": "Solvely",
@@ -675,12 +693,20 @@
       "rating": 4.7,
       "count": 104000,
       "pricing": "価格未確認",
-      "idea": "機能・料金・レビューを追加調査する候補。",
-      "good": [],
-      "bad": [],
-      "evidence": "各国App Storeの公開製品説明・掲載情報（2026-12-13）",
-      "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id1445023295"
+      "idea": "登録や課金の前に実際の教材を体験できるようにする。",
+      "good": [
+        "書籍の要点と練習問題を短時間で読める",
+        "広告で想像した内容と違っても購入に満足した声"
+      ],
+      "bad": [
+        "登録直後の無料体験への誘導が強いとの指摘",
+        "広告動画から想像した体験と実際の内容に差がある"
+      ],
+      "evidence": "米国App Store：3月13日・11月23日の掲載レビュー2件（年表示なし）。2026-12-13閲覧",
+      "reviewStatus": "reviewed",
+      "source": "https://apps.apple.com/us/app/id1445023295",
+      "reviewSource": "https://apps.apple.com/us/app/id1445023295?see-all=reviews",
+      "reviewedAt": "2026-12-13"
     },
     {
       "n": "Loora",
@@ -1031,12 +1057,19 @@
       "rating": 4.5,
       "count": 344,
       "pricing": "$4.99 買い切り・任意寄付",
-      "idea": "機能・料金・レビューを追加調査する候補。",
-      "good": [],
-      "bad": [],
-      "evidence": "各国App Storeの公開製品説明・掲載情報（2026-12-13）",
-      "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id307840670"
+      "idea": "長期利用に耐えるデータ互換性と検索性。",
+      "good": [
+        "長年利用している人がいる",
+        "多面カード・音声読み上げ・復習設定・バックアップの自由度"
+      ],
+      "bad": [
+        "デッキ全体の検索に回避操作を用いているとの記述（現在の仕様は未確認）"
+      ],
+      "evidence": "米国App Store：8月20日・5月18日・9月28日の掲載レビュー3件。2026-12-13閲覧",
+      "reviewStatus": "reviewed",
+      "source": "https://apps.apple.com/us/app/id307840670",
+      "reviewSource": "https://apps.apple.com/us/app/id307840670?see-all=reviews",
+      "reviewedAt": "2026-12-13"
     },
     {
       "n": "Mochi",
@@ -1047,12 +1080,21 @@
       "rating": 4.6,
       "count": 179,
       "pricing": "無料ダウンロード",
-      "idea": "機能・料金・レビューを追加調査する候補。",
-      "good": [],
-      "bad": [],
-      "evidence": "各国App Storeの公開製品説明・掲載情報（2026-12-13）",
-      "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id1507775056"
+      "idea": "表面表示前の誤評価防止、複数面カードとシンプルなUI。",
+      "good": [
+        "整理しやすい複数面カードと穴埋め、調整可能な復習間隔",
+        "Ankiより親しみやすいUIとテンプレート"
+      ],
+      "bad": [
+        "ゲーム形式の復習を望む声",
+        "誤スワイプで表面を確認する前に評価してしまうとの指摘",
+        "2023年時点の画面サイズ変更時の不具合"
+      ],
+      "evidence": "米国App Store：2023-12-27・2025-02-28ほか掲載レビュー3件。2026-12-13閲覧",
+      "reviewStatus": "reviewed",
+      "source": "https://apps.apple.com/us/app/id1507775056",
+      "reviewSource": "https://apps.apple.com/us/app/id1507775056?see-all=reviews",
+      "reviewedAt": "2026-12-13"
     },
     {
       "n": "Khan Academy",
@@ -1079,12 +1121,21 @@
       "rating": 4.9,
       "count": 4900,
       "pricing": "価格未確認",
-      "idea": "機能・料金・レビューを追加調査する候補。",
-      "good": [],
-      "bad": [],
-      "evidence": "各国App Storeの公開製品説明・掲載情報（2026-12-13）",
-      "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id1559557734"
+      "idea": "ゲーム報酬と真の想起成功を結び付け、記述式復習も提供する。",
+      "good": [
+        "農場とカード戦闘という選べるゲーム体験",
+        "短い課題と育成で復習が退屈になりにくい"
+      ],
+      "bad": [
+        "月額・年額料金や無料プレイのエネルギー制限への不満",
+        "選択肢で正解できても実際には想起できないという指摘",
+        "クエスト達成が学習目的を上回る場合がある"
+      ],
+      "evidence": "米国App Store：2025-07-14・4月21日・8月8日・3月24日の掲載レビュー4件。2026-12-13閲覧",
+      "reviewStatus": "reviewed",
+      "source": "https://apps.apple.com/us/app/id1559557734",
+      "reviewSource": "https://apps.apple.com/us/app/id1559557734?see-all=reviews",
+      "reviewedAt": "2026-12-13"
     },
     {
       "n": "Imprint",
@@ -1095,12 +1146,21 @@
       "rating": 4.8,
       "count": 63000,
       "pricing": "価格未確認",
-      "idea": "機能・料金・レビューを追加調査する候補。",
-      "good": [],
-      "bad": [],
-      "evidence": "各国App Storeの公開製品説明・掲載情報（2026-12-13）",
-      "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id1482780647"
+      "idea": "カードの情報密度を選べるようにし、図解は説明に独自の価値を持たせる。",
+      "good": [
+        "短い文章と図解で読書が苦手でも読み進めやすい",
+        "小さなレッスンと確認問題、分野の多さ"
+      ],
+      "bad": [
+        "1ページの情報が少なすぎるとの意見",
+        "図が文章の繰り返しだけになる場合がある",
+        "美術史など一部分野の教材が少ないとの声"
+      ],
+      "evidence": "米国App Store：8月31日・9月12日・8月3日・2023-12-19の掲載レビュー4件。2026-12-13閲覧",
+      "reviewStatus": "reviewed",
+      "source": "https://apps.apple.com/us/app/id1482780647",
+      "reviewSource": "https://apps.apple.com/us/app/id1482780647?see-all=reviews",
+      "reviewedAt": "2026-12-13"
     },
     {
       "n": "Forest",
@@ -1337,13 +1397,21 @@
       "rating": 4.7,
       "count": 34,
       "summary": "Ankiの学習進捗やCSVを取り込める暗記カードアプリ。PDFやEPUBなどからAIでカードを作り、オフラインでも間隔反復で復習できる。",
-      "idea": "Anki移行と初心者向けUIを両立する設計。",
+      "idea": "インポート時の追記・新規デッキを選択可能にする。",
       "pricing": "無料＋アプリ内課金",
-      "good": [],
-      "bad": [],
-      "evidence": "App Store公開製品説明・掲載情報（2026-12-13確認、評価数は概数を含む）",
-      "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id1546202212"
+      "good": [
+        "自作デッキと共有デッキの両方を利用できる",
+        "余計な機能が少なく使いやすい"
+      ],
+      "bad": [
+        "既存デッキへのAnki・CSV追加とランダム順の要望",
+        "通知文を普通の文面に変更したいとの声"
+      ],
+      "evidence": "米国App Store：5月19日・3月4日・2024-11-10の掲載レビュー3件。2026-12-13閲覧",
+      "reviewStatus": "reviewed",
+      "source": "https://apps.apple.com/us/app/id1546202212",
+      "reviewSource": "https://apps.apple.com/us/app/id1546202212?see-all=reviews",
+      "reviewedAt": "2026-12-13"
     },
     {
       "n": "RemNote",
@@ -1353,13 +1421,21 @@
       "rating": 4.8,
       "count": 1800,
       "summary": "ノートの文章から直接暗記カードを作り、間隔反復で覚えるアプリ。PDFへの注釈、知識同士のリンク、タスク管理までまとめて扱う。",
-      "idea": "ノート編集とカード生成を別工程にしない設計。",
+      "idea": "基本機能の導線を短くし、高度な機能は段階的に提示する。",
       "pricing": "無料＋アプリ内課金",
-      "good": [],
-      "bad": [],
-      "evidence": "App Store公開製品説明・掲載情報（2026-12-13確認、評価数は概数を含む）",
-      "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id1545429784"
+      "good": [
+        "ノート整理と同時に暗記カードを作れる",
+        "端末間同期やショートカット、学習機能の統合"
+      ],
+      "bad": [
+        "ショートカットを覚えるまで時間がかかるとの声",
+        "多機能さを導入前に懸念した利用者もいる"
+      ],
+      "evidence": "米国App Store：2023-10-18・7月20日・11月18日の掲載レビュー3件。2026-12-13閲覧",
+      "reviewStatus": "reviewed",
+      "source": "https://apps.apple.com/us/app/id1545429784",
+      "reviewSource": "https://apps.apple.com/us/app/id1545429784?see-all=reviews",
+      "reviewedAt": "2026-12-13"
     },
     {
       "n": "Noji",
@@ -1369,13 +1445,20 @@
       "rating": 4.6,
       "count": 14000,
       "summary": "旧Anki Pro。カードを自由に作り、間隔反復で学習する。既存の公開デッキや共同編集、Web版との連携も提供する。",
-      "idea": "自作教材の自由度とコミュニティの組み合わせ。",
+      "idea": "進捗の見える化とAI生成の利用枠を検討。",
       "pricing": "無料＋アプリ内課金",
-      "good": [],
-      "bad": [],
-      "evidence": "App Store公開製品説明・掲載情報（2026-12-13確認、評価数は概数を含む）",
-      "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id1573585542"
+      "good": [
+        "カード残数が減ることで進捗を実感できる",
+        "同期・オフライン・使いやすいカード作成"
+      ],
+      "bad": [
+        "AI生成デッキの上限拡大要望"
+      ],
+      "evidence": "米国App Store：8月25日・6月10日・4月9日の掲載レビュー3件（年表示なし）。2026-12-13閲覧",
+      "reviewStatus": "reviewed",
+      "source": "https://apps.apple.com/us/app/id1573585542",
+      "reviewSource": "https://apps.apple.com/us/app/id1573585542?see-all=reviews",
+      "reviewedAt": "2026-12-13"
     },
     {
       "n": "StudyLess",
@@ -1401,13 +1484,20 @@
       "rating": 4.7,
       "count": 35000,
       "summary": "SNSを眺める代わりに、本や心理学などの知識をイラスト付きの短いカードで学ぶ。自分の授業資料もノート・クイズ・カードに変換できる。",
-      "idea": "娯楽的な知識フィードと自作教材を同じアプリに統合。",
+      "idea": "既存の自動処理を残し、チャットは追加操作として提供する。",
       "pricing": "無料＋アプリ内課金",
-      "good": [],
-      "bad": [],
-      "evidence": "App Store公開製品説明・掲載情報（2026-12-13確認、評価数は概数を含む）",
-      "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id6502794561"
+      "good": [
+        "学びたいテーマを入力するだけでレッスンを生成できる"
+      ],
+      "bad": [
+        "更新後のチャット中心の講義ノート作成に余分な操作が増えたとの声",
+        "処理時に空白画面になるとの報告"
+      ],
+      "evidence": "米国App Store：11月14日・8月3日の掲載レビュー2件（年表示なし）。2026-12-13閲覧",
+      "reviewStatus": "reviewed",
+      "source": "https://apps.apple.com/us/app/id6502794561",
+      "reviewSource": "https://apps.apple.com/us/app/id6502794561?see-all=reviews",
+      "reviewedAt": "2026-12-13"
     },
     {
       "n": "Headway",
@@ -1465,13 +1555,18 @@
       "rating": 4.8,
       "count": 18000,
       "summary": "授業を録音するとAIがノート、学習ガイド、クイズ、暗記カードに変換する。講義を受けながら復習用の教材を用意できる。",
-      "idea": "講義録音から復習までの連続した導線。",
+      "idea": "講義録音から復習教材までを自動化する。",
       "pricing": "無料＋アプリ内課金",
-      "good": [],
+      "good": [
+        "講義中にノートを取らず内容に集中できる",
+        "文字起こし・要約・ノートをまとめて取得できる"
+      ],
       "bad": [],
-      "evidence": "App Store公開製品説明・掲載情報（2026-12-13確認、評価数は概数を含む）",
-      "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id6479320349"
+      "evidence": "米国App Store：10月26日・9月17日の掲載レビュー2件（年表示なし）。短所は未確認。2026-12-13閲覧",
+      "reviewStatus": "reviewed",
+      "source": "https://apps.apple.com/us/app/id6479320349",
+      "reviewSource": "https://apps.apple.com/us/app/id6479320349?see-all=reviews",
+      "reviewedAt": "2026-12-13"
     },
     {
       "n": "Studley",
@@ -1545,13 +1640,18 @@
       "rating": 4.7,
       "count": 611,
       "summary": "好きな音楽を聴きながら歌詞の穴埋め問題を解く語学アプリ。難易度選択、翻訳、カラオケ、スコア競争も用意されている。",
-      "idea": "趣味のコンテンツそのものを出題にする。",
+      "idea": "好きなコンテンツを学習問題に変える。",
       "pricing": "無料＋アプリ内課金",
-      "good": [],
+      "good": [
+        "曲を使うので語彙練習が楽しい",
+        "難易度調整と未収録曲のリクエスト機能"
+      ],
       "bad": [],
-      "evidence": "App Store公開製品説明・掲載情報（2026-12-13確認、評価数は概数を含む）",
-      "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id1192698323"
+      "evidence": "米国App Store：2025-02-21の掲載レビュー1件。短所は未確認。2026-12-13閲覧",
+      "reviewStatus": "reviewed",
+      "source": "https://apps.apple.com/us/app/id1192698323",
+      "reviewSource": "https://apps.apple.com/us/app/id1192698323?see-all=reviews",
+      "reviewedAt": "2026-12-13"
     },
     {
       "n": "FluentU",
@@ -1609,13 +1709,21 @@
       "rating": 4.9,
       "count": 1500,
       "summary": "日本語を学ぶ人向けに文字・語彙・漢字・文法を練習するアプリ。教科書やJLPT別の学習経路、育成キャラクター、漫画の解放要素がある。",
-      "idea": "学習カリキュラムと収集・育成要素の統合。",
+      "idea": "自由度の高さを保ちつつ初期設定を簡単にする。",
       "pricing": "無料＋アプリ内課金",
-      "good": [],
-      "bad": [],
-      "evidence": "App Store公開製品説明・掲載情報（2026-12-13確認、評価数は概数を含む）",
-      "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id1542730063"
+      "good": [
+        "既知の項目を飛ばせる柔軟性と豊富な無料教材",
+        "複数のゲームや語呂合わせで練習できる"
+      ],
+      "bad": [
+        "設定の理解に時間がかかる",
+        "1日に複数回の復習を促す機能への要望"
+      ],
+      "evidence": "米国App Store：11月12日ほか掲載レビュー2件。2026-12-13閲覧",
+      "reviewStatus": "reviewed",
+      "source": "https://apps.apple.com/us/app/id1542730063",
+      "reviewSource": "https://apps.apple.com/us/app/id1542730063?see-all=reviews",
+      "reviewedAt": "2026-12-13"
     },
     {
       "n": "Satori Reader",
@@ -1769,13 +1877,18 @@
       "rating": 4.8,
       "count": 11000,
       "summary": "集中している間に豆のキャラクターも作業し、終了すると部屋を飾る報酬を獲得できる。アプリ制限や休憩タイマーも搭載。",
-      "idea": "キャラクターとの共同作業による集中維持。",
+      "idea": "集中を報酬と結び付け、許可アプリは柔軟に設定する。",
       "pricing": "無料＋アプリ内課金",
-      "good": [],
+      "good": [
+        "キャラクターと一緒に集中する体験が勉強や掃除の動機になる",
+        "音楽など必要なアプリを許可しつつ他を制限できる"
+      ],
       "bad": [],
-      "evidence": "App Store公開製品説明・掲載情報（2026-12-13確認、評価数は概数を含む）",
-      "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id6742278016"
+      "evidence": "米国App Store：11月21日の掲載レビュー1件（年表示なし）。短所は未確認。2026-12-13閲覧",
+      "reviewStatus": "reviewed",
+      "source": "https://apps.apple.com/us/app/id6742278016",
+      "reviewSource": "https://apps.apple.com/us/app/id6742278016?see-all=reviews",
+      "reviewedAt": "2026-12-13"
     },
     {
       "n": "Focuslyst",
@@ -1897,13 +2010,20 @@
       "rating": 4.8,
       "count": 25000,
       "summary": "PDFや手書きノートをタグとレイヤーで整理できる。元の教材を変えずに注釈を重ね、表示を切り替えられる。Proは買い切り。",
-      "idea": "教材と解答のレイヤー分離。",
+      "idea": "PDF周囲に書き込み領域を確保し、買い切りを選べる設計。",
       "pricing": "無料＋アプリ内課金",
-      "good": [],
-      "bad": [],
-      "evidence": "App Store公開製品説明・掲載情報（2026-12-13確認、評価数は概数を含む）",
-      "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id1587904334"
+      "good": [
+        "買い切り料金を評価する学生の声",
+        "録音と手書きノートの位置連動、ノート間移動の手軽さ"
+      ],
+      "bad": [
+        "PDFのスライド脇に余白を追加して書き込みたいという要望"
+      ],
+      "evidence": "米国App Store：6月14日・8月28日・2025-11-23の掲載レビュー3件。2026-12-13閲覧",
+      "reviewStatus": "reviewed",
+      "source": "https://apps.apple.com/us/app/id1587904334",
+      "reviewSource": "https://apps.apple.com/us/app/id1587904334?see-all=reviews",
+      "reviewedAt": "2026-12-13"
     },
     {
       "n": "Flexcil",
@@ -1945,13 +2065,18 @@
       "rating": 4.7,
       "count": 34000,
       "summary": "数学・科学・プログラミングなどを、図や操作できる問題を使って理解する。答えを覚えるだけでなく、考え方を学ぶことを重視している。",
-      "idea": "操作可能な図解と段階的な出題。",
+      "idea": "段階的な問題と操作可能な図解で理解を支援。",
       "pricing": "無料＋アプリ内課金",
-      "good": [],
+      "good": [
+        "数学とプログラミングの内容を細かく分けて理解しやすくしているとの声",
+        "STEMの復習を楽しめる"
+      ],
       "bad": [],
-      "evidence": "App Store公開製品説明・掲載情報（2026-12-13確認、評価数は概数を含む）",
-      "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id913335252"
+      "evidence": "米国App Store：10月19日の掲載レビュー1件（年表示なし）。短所は未確認。2026-12-13閲覧",
+      "reviewStatus": "reviewed",
+      "source": "https://apps.apple.com/us/app/id913335252",
+      "reviewSource": "https://apps.apple.com/us/app/id913335252?see-all=reviews",
+      "reviewedAt": "2026-12-13"
     },
     {
       "n": "Photomath",
@@ -2064,6 +2189,251 @@
       "evidence": "App Store公開製品説明・掲載情報（2026-12-13確認、評価数は概数を含む）",
       "reviewStatus": "pending",
       "source": "https://apps.apple.com/jp/app/id505410049"
+    },
+    {
+      "n": "Wokabulary",
+      "id": "1667619825",
+      "market": "us",
+      "cat": "暗記・復習",
+      "rating": 4.6,
+      "count": 28,
+      "summary": "自分で集めた単語をタグで分類し、間隔反復で復習。入力・聞き取り・カード形式に対応し、Apple Watchやホーム画面のウィジェットからも練習できる。",
+      "idea": "Apple製品間の連携と外部アプリからの単語追加。",
+      "good": [
+        "MacとiOSの連携やCSVの柔軟性、家族契約を評価"
+      ],
+      "bad": [],
+      "evidence": "2025-06-28の掲載レビュー1件。短所未確認。2026-12-13閲覧",
+      "pricing": "60語まで無料、以降サブスク",
+      "reviewStatus": "reviewed",
+      "source": "https://apps.apple.com/us/app/id1667619825",
+      "reviewSource": "https://apps.apple.com/us/app/id1667619825?see-all=reviews",
+      "reviewedAt": "2026-12-13"
+    },
+    {
+      "n": "LingoLooper",
+      "id": "1670913076",
+      "market": "us",
+      "cat": "語学",
+      "rating": 4.9,
+      "count": 1700,
+      "summary": "3Dの街に住み、カフェや病院などでAIキャラクターと外国語を話す。会話から語彙を保存・復習でき、コインで新しい場所を解放する。",
+      "idea": "ゲーム空間と発話練習を組み合わせる。",
+      "good": [],
+      "bad": [],
+      "evidence": "App Store掲載の製品説明。レビュー未調査。2026-12-13閲覧",
+      "pricing": "無料＋アプリ内課金",
+      "reviewStatus": "pending",
+      "source": "https://apps.apple.com/us/app/id1670913076"
+    },
+    {
+      "n": "DuoCards",
+      "id": "1508159917",
+      "market": "us",
+      "cat": "語学",
+      "rating": 4.7,
+      "count": 1500,
+      "summary": "動画字幕・記事などで見つけた表現を自分のカードに保存し、間隔反復やAI会話で練習する。",
+      "idea": "実素材と個人語彙帳をつなぐ。",
+      "good": [
+        "他の学習サービスで覚えたい表現を集約できる"
+      ],
+      "bad": [
+        "過去に機能不具合があったが、投稿者によれば修正済み"
+      ],
+      "evidence": "2024-06-29の掲載レビュー1件。2026-12-13閲覧",
+      "pricing": "無料＋アプリ内課金",
+      "reviewStatus": "reviewed",
+      "source": "https://apps.apple.com/us/app/id1508159917",
+      "reviewSource": "https://apps.apple.com/us/app/id1508159917?see-all=reviews",
+      "reviewedAt": "2026-12-13"
+    },
+    {
+      "n": "Nihongo",
+      "id": "881697245",
+      "market": "us",
+      "cat": "語学",
+      "rating": 4.8,
+      "count": 1900,
+      "summary": "日本語辞書、撮影した文字の認識、文章のふりがな表示、暗記カードを統合。調べた単語から自動で復習カードが作られる。",
+      "idea": "検索履歴を復習に変え、休止後の復習負荷を調整する。",
+      "good": [
+        "写真や辞書から素早くカードを作れる",
+        "学習を休んだ後に大量の復習に圧倒されにくいという声"
+      ],
+      "bad": [],
+      "evidence": "2024-06-11の掲載レビュー1件。短所未確認。2026-12-13閲覧",
+      "pricing": "無料＋アプリ内課金",
+      "reviewStatus": "reviewed",
+      "source": "https://apps.apple.com/us/app/id881697245",
+      "reviewSource": "https://apps.apple.com/us/app/id881697245?see-all=reviews",
+      "reviewedAt": "2026-12-13"
+    },
+    {
+      "n": "Learn Japanese!!!",
+      "id": "972910242",
+      "market": "us",
+      "cat": "語学",
+      "rating": 4.5,
+      "count": 588,
+      "summary": "初学者向けに日本語の文字・語彙・文法・発音を学べる。進捗に応じた復習機能を備える。",
+      "idea": "文字練習と復習の統合。",
+      "good": [
+        "書き取りの不具合修正後、日常的に利用しているとの声"
+      ],
+      "bad": [
+        "2017年に書き取り不具合があったが投稿者によれば修正済み"
+      ],
+      "evidence": "2017-10-10の掲載レビュー1件。2026-12-13閲覧",
+      "pricing": "無料＋アプリ内課金",
+      "reviewStatus": "reviewed",
+      "source": "https://apps.apple.com/us/app/id972910242",
+      "reviewSource": "https://apps.apple.com/us/app/id972910242?see-all=reviews",
+      "reviewedAt": "2026-12-13"
+    },
+    {
+      "n": "Habitica",
+      "id": "994882113",
+      "market": "us",
+      "cat": "ゲーミフィケーション",
+      "rating": 4.3,
+      "count": 3800,
+      "summary": "日常のタスクや習慣を達成して経験値・装備を獲得するRPG型管理アプリ。仲間とパーティーを組み、共同で敵に挑める。",
+      "idea": "学習以外のタスクにも共通報酬を与える設計。",
+      "good": [],
+      "bad": [],
+      "evidence": "App Store掲載の製品説明。レビュー未調査。2026-12-13閲覧",
+      "pricing": "無料＋アプリ内課金",
+      "reviewStatus": "pending",
+      "source": "https://apps.apple.com/us/app/id994882113"
+    },
+    {
+      "n": "Finch",
+      "id": "1528595748",
+      "market": "us",
+      "cat": "ゲーミフィケーション",
+      "rating": 4.9,
+      "count": 785000,
+      "summary": "日々の小さな目標を達成してペットを育てる習慣管理アプリ。日記や振り返りとキャラクターの成長を組み合わせる。",
+      "idea": "習慣化におけるキャラクターへの愛着の活用。",
+      "good": [],
+      "bad": [],
+      "evidence": "App Store掲載の製品説明。レビュー未調査。2026-12-13閲覧",
+      "pricing": "無料＋アプリ内課金",
+      "reviewStatus": "pending",
+      "source": "https://apps.apple.com/us/app/id1528595748"
+    },
+    {
+      "n": "Facts",
+      "id": "924977069",
+      "market": "us",
+      "cat": "マイクロラーニング",
+      "rating": 4.8,
+      "count": 71000,
+      "summary": "科学・歴史・生き物などの雑学を一つずつ読む知識アプリ。お気に入り・検索・文字や配色の変更などが有料機能として提供される。",
+      "idea": "短い知識コンテンツとカスタマイズ課金。",
+      "good": [
+        "興味を持ちやすく継続して閲覧できる"
+      ],
+      "bad": [
+        "一部の情報の正確性を疑問視する声（事実関係は未検証）"
+      ],
+      "evidence": "2022-02-16の掲載レビュー1件。2026-12-13閲覧",
+      "pricing": "無料＋アプリ内課金",
+      "reviewStatus": "reviewed",
+      "source": "https://apps.apple.com/us/app/id924977069",
+      "reviewSource": "https://apps.apple.com/us/app/id924977069?see-all=reviews",
+      "reviewedAt": "2026-12-13"
+    },
+    {
+      "n": "Nerdish",
+      "id": "1552613187",
+      "market": "us",
+      "cat": "マイクロラーニング",
+      "rating": 4.8,
+      "count": 2800,
+      "summary": "人が執筆した科学や歴史、芸術などの記事を短い章に分けて読む。知識の背景や理由を説明することを重視。",
+      "idea": "単なる豆知識ではなく関連する背景を教える。",
+      "good": [
+        "短い記事の質や読みやすさを評価",
+        "未知の分野を発見できる"
+      ],
+      "bad": [],
+      "evidence": "2025-12-30・12-31の掲載レビュー2件。短所未確認。2026-12-13閲覧",
+      "pricing": "広告付き無料、任意サブスク",
+      "reviewStatus": "reviewed",
+      "source": "https://apps.apple.com/us/app/id1552613187",
+      "reviewSource": "https://apps.apple.com/us/app/id1552613187?see-all=reviews",
+      "reviewedAt": "2026-12-13"
+    },
+    {
+      "n": "Kinnu",
+      "id": "1625333066",
+      "market": "us",
+      "cat": "マイクロラーニング",
+      "rating": 4.8,
+      "count": 538,
+      "summary": "知識マップ上の分野を探索しながら短い教材と適応型クイズで学ぶ。記憶を維持する復習機能も備えている。",
+      "idea": "知識探索を地図化し、復習と進捗を統合する。",
+      "good": [
+        "独特な地図型レイアウトと多分野の教材",
+        "SNSの代わりに利用しているとの声"
+      ],
+      "bad": [
+        "特定分野の深掘りや数学などの教材拡大への要望"
+      ],
+      "evidence": "10月26日・7月3日・7月7日・7月16日の掲載レビュー4件（年表示なし）。2026-12-13閲覧",
+      "pricing": "無料＋アプリ内課金",
+      "reviewStatus": "reviewed",
+      "source": "https://apps.apple.com/us/app/id1625333066",
+      "reviewSource": "https://apps.apple.com/us/app/id1625333066?see-all=reviews",
+      "reviewedAt": "2026-12-13"
+    },
+    {
+      "n": "Feyn",
+      "id": "1533923364",
+      "market": "us",
+      "cat": "暗記・復習",
+      "rating": 4.3,
+      "count": 99,
+      "summary": "Apple Pencilで縦長の暗記カードを手書き作成し、間隔反復で復習する。iPadの分割画面で作ってiPhoneで見直す使い方を想定している。",
+      "idea": "縦長カードとiPad分割画面を活用する。",
+      "good": [
+        "手書きと縦長カードが分割画面で便利",
+        "化学や解剖学の図を覚える用途で評価"
+      ],
+      "bad": [
+        "カードをめくる操作や個別デッキの通知設定への要望",
+        "フォルダ階層・裏面出題の要望は既存機能で解決できると案内された"
+      ],
+      "evidence": "2023-09-09・2024-08-06・2021-02-13の掲載レビュー3件。2026-12-13閲覧",
+      "pricing": "無料＋アプリ内課金",
+      "reviewStatus": "reviewed",
+      "source": "https://apps.apple.com/us/app/id1533923364",
+      "reviewSource": "https://apps.apple.com/us/app/id1533923364?see-all=reviews",
+      "reviewedAt": "2026-12-13"
+    },
+    {
+      "n": "AlgoApp",
+      "id": "689185915",
+      "market": "jp",
+      "cat": "暗記・復習",
+      "rating": 4.6,
+      "count": 2421,
+      "summary": "暗記カードを使って学ぶアプリ。旧AnkiAppとして知られ、公式Ankiとは別のサービス。年間の有料プランを提供する。",
+      "idea": "名称やデータ互換性を明確にする。",
+      "good": [
+        "長期利用者から開発チームの不具合対応の速さを評価する声"
+      ],
+      "bad": [
+        "過去に複数の不具合があったとの報告。現状は未確認"
+      ],
+      "evidence": "2024-04-04の日本ストア掲載レビュー1件。2026-12-13閲覧",
+      "pricing": "無料＋アプリ内課金",
+      "reviewStatus": "reviewed",
+      "source": "https://apps.apple.com/jp/app/id689185915",
+      "reviewSource": "https://apps.apple.com/jp/app/id689185915?see-all=reviews",
+      "reviewedAt": "2026-12-13"
     }
   ],
   "chartSources": {
