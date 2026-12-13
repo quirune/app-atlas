@@ -375,7 +375,8 @@
         "Ankiと比べた想起練習への改善要望"
       ],
       "evidence": "米国ストア掲載レビュー2件（5月20日・2024年12月31日）",
-      "idea": "高速な教材取り込みと、自由度の高い復習方式の両立。"
+      "idea": "高速な教材取り込みと、自由度の高い復習方式の両立。",
+      "addedOrder": 1
     },
     {
       "n": "Knowt",
@@ -393,7 +394,8 @@
         "過去にXP・連続記録の通知が学習を妨げたとの指摘（同レビューによれば修正済み）"
       ],
       "evidence": "米国ストア掲載レビュー1件（2024年8月25日）",
-      "idea": "ゲーミフィケーションを学習の邪魔にならない形で実装する。"
+      "idea": "ゲーミフィケーションを学習の邪魔にならない形で実装する。",
+      "addedOrder": 2
     },
     {
       "n": "StudyFetch",
@@ -412,7 +414,8 @@
         "数学・物理・化学の演習問題生成への改善要望"
       ],
       "evidence": "米国ストア掲載レビュー1件（7月29日、年表示なし）",
-      "idea": "理系科目の途中式や図解を重視した教材生成。開発者は対話機能による画像生成も案内している。"
+      "idea": "理系科目の途中式や図解を重視した教材生成。開発者は対話機能による画像生成も案内している。",
+      "addedOrder": 3
     },
     {
       "n": "LingQ",
@@ -430,7 +433,8 @@
         "未知の文字体系を学び始める完全初心者には難しいとの指摘"
       ],
       "evidence": "米国ストア掲載レビュー1件（2024年11月24日）",
-      "idea": "文字・基礎語彙の導入から実素材へ移行する学習導線。"
+      "idea": "文字・基礎語彙の導入から実素材へ移行する学習導線。",
+      "addedOrder": 4
     },
     {
       "n": "Migaku",
@@ -449,7 +453,8 @@
         "2024年時点のオフライン対応要望"
       ],
       "evidence": "米国ストア掲載レビュー2件（2024年1月25日・5月31日）",
-      "idea": "通信なしで学習を続けられるローカル優先設計。現行版での解消状況は未確認。"
+      "idea": "通信なしで学習を続けられるローカル優先設計。現行版での解消状況は未確認。",
+      "addedOrder": 5
     },
     {
       "n": "Study Bunny",
@@ -468,7 +473,8 @@
         "音楽を解放する必要があるとの指摘"
       ],
       "evidence": "米国ストア掲載レビュー2件（10月15日・16日、年表示なし）",
-      "idea": "学習時間と報酬を連動させつつタイマーの信頼性を確保する。"
+      "idea": "学習時間と報酬を連動させつつタイマーの信頼性を確保する。",
+      "addedOrder": 6
     },
     {
       "n": "열품타",
@@ -487,7 +493,8 @@
         "タイマー表示の変更、許可アプリと停止動作への不満"
       ],
       "evidence": "韓国ストア掲載レビュー3件（2025年8月20日ほか）",
-      "idea": "基本操作を維持したまま新機能を追加し、学習計測を中断させない。"
+      "idea": "基本操作を維持したまま新機能を追加し、学習計測を中断させない。",
+      "addedOrder": 7
     },
     {
       "n": "랭플릭스",
@@ -506,7 +513,8 @@
         "モバイルでのNetflix二言語字幕への要望（開発者は著作権上の制約を説明）"
       ],
       "evidence": "韓国ストア掲載レビュー3件（2025年9月17日、5月2日ほか）",
-      "idea": "許諾済み・自分で用意した動画教材で短尺視聴と復習を接続。"
+      "idea": "許諾済み・自分で用意した動画教材で短尺視聴と復習を接続。",
+      "addedOrder": 8
     },
     {
       "n": "오르조",
@@ -524,7 +532,8 @@
         "2024年のOS移行時の契約管理・返金手続きへの不満"
       ],
       "evidence": "韓国ストア掲載レビュー2件（2023年4月12日、2024年7月5日）",
-      "idea": "試験問題の構造化と復習、データのバックアップ・移行性を重視する。過去の障害の現状は未確認。"
+      "idea": "試験問題の構造化と復習、データのバックアップ・移行性を重視する。過去の障害の現状は未確認。",
+      "addedOrder": 9
     },
     {
       "n": "死神單字",
@@ -544,7 +553,8 @@
         "訳語を編集する機能やノート書式の改善要望"
       ],
       "evidence": "台湾ストア掲載レビュー4件（2025年9月23日、11月15日ほか）",
-      "idea": "無料の試験別語彙集でも、同期や編集機能に差別化の余地があるか検証する。"
+      "idea": "無料の試験別語彙集でも、同期や編集機能に差別化の余地があるか検証する。",
+      "addedOrder": 10
     },
     {
       "n": "Amiko",
@@ -563,7 +573,8 @@
         "学生向けの適切なキャラクターやシナリオを増やしてほしいという要望"
       ],
       "evidence": "台湾ストア掲載レビュー3件（11月25日、10月16日ほか）",
-      "idea": "学習者の年齢に合った物語と、会話から復習への自然な接続。"
+      "idea": "学習者の年齢に合った物語と、会話から復習への自然な接続。",
+      "addedOrder": 11
     },
     {
       "n": "Wilgo",
@@ -582,7 +593,8 @@
         "生成された教材のタグ表示や空白画像の不具合報告"
       ],
       "evidence": "フランスストア掲載レビュー1件（5月27日、年表示なし）",
-      "idea": "地域の教育課程への適合と、生成教材の品質検査を重視。"
+      "idea": "地域の教育課程への適合と、生成教材の品質検査を重視。",
+      "addedOrder": 12
     },
     {
       "n": "Knowunity",
@@ -600,7 +612,8 @@
         "共有教材の疑問に投稿者から回答が来ないという過去の指摘"
       ],
       "evidence": "ドイツストア掲載レビュー1件（2023年10月16日）",
-      "idea": "共有教材に質問・解説を補完する仕組み。現行版での改善状況は未確認。"
+      "idea": "共有教材に質問・解説を補完する仕組み。現行版での改善状況は未確認。",
+      "addedOrder": 13
     },
     {
       "n": "AnkiMobile Flashcards",
@@ -622,7 +635,8 @@
       ],
       "evidence": "米国ストア掲載レビュー2件（2022年5月2日、7月7日）",
       "reviewStatus": "reviewed",
-      "source": "https://apps.apple.com/us/app/id373493387"
+      "source": "https://apps.apple.com/us/app/id373493387",
+      "addedOrder": 14
     },
     {
       "n": "Brainscape",
@@ -646,7 +660,8 @@
       "reviewStatus": "reviewed",
       "source": "https://apps.apple.com/us/app/id442415567",
       "reviewSource": "https://apps.apple.com/us/app/id442415567?see-all=reviews",
-      "reviewedAt": "2026-12-13"
+      "reviewedAt": "2026-12-13",
+      "addedOrder": 15
     },
     {
       "n": "Solvely",
@@ -662,7 +677,8 @@
       "bad": [],
       "evidence": "各国App Storeの公開製品説明・掲載情報（2026-12-13）",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id6446930976"
+      "source": "https://apps.apple.com/us/app/id6446930976",
+      "addedOrder": 16
     },
     {
       "n": "말해보카",
@@ -682,7 +698,8 @@
       "aliases": [
         "Epop",
         "말해보카"
-      ]
+      ],
+      "addedOrder": 17
     },
     {
       "n": "Deepstash",
@@ -706,7 +723,8 @@
       "reviewStatus": "reviewed",
       "source": "https://apps.apple.com/us/app/id1445023295",
       "reviewSource": "https://apps.apple.com/us/app/id1445023295?see-all=reviews",
-      "reviewedAt": "2026-12-13"
+      "reviewedAt": "2026-12-13",
+      "addedOrder": 18
     },
     {
       "n": "Loora",
@@ -722,7 +740,8 @@
       "bad": [],
       "evidence": "各国App Storeの公開製品説明・掲載情報（2026-12-13）",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id1552708303"
+      "source": "https://apps.apple.com/us/app/id1552708303",
+      "addedOrder": 19
     },
     {
       "n": "Vaia",
@@ -738,7 +757,8 @@
       "bad": [],
       "evidence": "各国App Storeの公開製品説明・掲載情報（2026-12-13）",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id1439949520"
+      "source": "https://apps.apple.com/us/app/id1439949520",
+      "addedOrder": 20
     },
     {
       "n": "Duolingo",
@@ -759,7 +779,8 @@
       ],
       "evidence": "米国ストア掲載レビュー3件（6月8日、5月23日、2024年5月24日）",
       "reviewStatus": "reviewed",
-      "source": "https://apps.apple.com/us/app/id570060128"
+      "source": "https://apps.apple.com/us/app/id570060128",
+      "addedOrder": 21
     },
     {
       "n": "Drops",
@@ -778,7 +799,8 @@
       "bad": [],
       "evidence": "米国ストア掲載レビュー1件（2022年6月17日）。短所は未確認",
       "reviewStatus": "reviewed",
-      "source": "https://apps.apple.com/us/app/id939540371"
+      "source": "https://apps.apple.com/us/app/id939540371",
+      "addedOrder": 22
     },
     {
       "n": "Memrise",
@@ -796,7 +818,8 @@
       "bad": [],
       "evidence": "米国ストア掲載レビュー1件（2019年6月7日）。短所は未確認",
       "reviewStatus": "reviewed",
-      "source": "https://apps.apple.com/us/app/id635966718"
+      "source": "https://apps.apple.com/us/app/id635966718",
+      "addedOrder": 23
     },
     {
       "n": "Falou",
@@ -812,7 +835,8 @@
       "bad": [],
       "evidence": "各国App Storeの公開製品説明・掲載情報（2026-12-13）",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id1460579936"
+      "source": "https://apps.apple.com/us/app/id1460579936",
+      "addedOrder": 24
     },
     {
       "n": "ELSA Speak",
@@ -828,7 +852,8 @@
       "bad": [],
       "evidence": "各国App Storeの公開製品説明・掲載情報（2026-12-13）",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id1083804886"
+      "source": "https://apps.apple.com/us/app/id1083804886",
+      "addedOrder": 25
     },
     {
       "n": "Eggbun",
@@ -844,7 +869,8 @@
       "bad": [],
       "evidence": "各国App Storeの公開製品説明・掲載情報（2026-12-13）",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id1082966024"
+      "source": "https://apps.apple.com/us/app/id1082966024",
+      "addedOrder": 26
     },
     {
       "n": "Bunpo",
@@ -860,7 +886,8 @@
       "bad": [],
       "evidence": "各国App Storeの公開製品説明・掲載情報（2026-12-13）",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id1279720052"
+      "source": "https://apps.apple.com/us/app/id1279720052",
+      "addedOrder": 27
     },
     {
       "n": "Speak",
@@ -876,7 +903,8 @@
       "bad": [],
       "evidence": "各国App Storeの公開製品説明・掲載情報（2026-12-13）",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id1286609883"
+      "source": "https://apps.apple.com/us/app/id1286609883",
+      "addedOrder": 28
     },
     {
       "n": "Lingvist",
@@ -892,7 +920,8 @@
       "bad": [],
       "evidence": "各国App Storeの公開製品説明・掲載情報（2026-12-13）",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id969093402"
+      "source": "https://apps.apple.com/us/app/id969093402",
+      "addedOrder": 29
     },
     {
       "n": "LingoDeer",
@@ -908,7 +937,8 @@
       "bad": [],
       "evidence": "各国App Storeの公開製品説明・掲載情報（2026-12-13）",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id1261193709"
+      "source": "https://apps.apple.com/us/app/id1261193709",
+      "addedOrder": 30
     },
     {
       "n": "Tandem",
@@ -924,7 +954,8 @@
       "bad": [],
       "evidence": "各国App Storeの公開製品説明・掲載情報（2026-12-13）",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id959001619"
+      "source": "https://apps.apple.com/us/app/id959001619",
+      "addedOrder": 31
     },
     {
       "n": "Cake",
@@ -943,7 +974,8 @@
       "bad": [],
       "evidence": "米国ストア掲載レビュー1件（2023年7月26日）。短所は未確認",
       "reviewStatus": "reviewed",
-      "source": "https://apps.apple.com/us/app/id1350420987"
+      "source": "https://apps.apple.com/us/app/id1350420987",
+      "addedOrder": 32
     },
     {
       "n": "Busuu",
@@ -959,7 +991,8 @@
       "bad": [],
       "evidence": "各国App Storeの公開製品説明・掲載情報（2026-12-13）",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id379968583"
+      "source": "https://apps.apple.com/us/app/id379968583",
+      "addedOrder": 33
     },
     {
       "n": "산타",
@@ -975,7 +1008,8 @@
       "bad": [],
       "evidence": "各国App Storeの公開製品説明・掲載情報（2026-12-13）",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/kr/app/id1148006701"
+      "source": "https://apps.apple.com/kr/app/id1148006701",
+      "addedOrder": 34
     },
     {
       "n": "Quizlet",
@@ -991,7 +1025,8 @@
       "bad": [],
       "evidence": "各国App Storeの公開製品説明・掲載情報（2026-12-13）",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/kr/app/id546473125"
+      "source": "https://apps.apple.com/kr/app/id546473125",
+      "addedOrder": 35
     },
     {
       "n": "QANDA",
@@ -1007,7 +1042,8 @@
       "bad": [],
       "evidence": "各国App Storeの公開製品説明・掲載情報（2026-12-13）",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/kr/app/id1270676408"
+      "source": "https://apps.apple.com/kr/app/id1270676408",
+      "addedOrder": 36
     },
     {
       "n": "헤이링",
@@ -1027,7 +1063,8 @@
       ],
       "evidence": "韓国ストア掲載レビュー1件（2025年1月6日）",
       "reviewStatus": "reviewed",
-      "source": "https://apps.apple.com/kr/app/id6511246156"
+      "source": "https://apps.apple.com/kr/app/id6511246156",
+      "addedOrder": 37
     },
     {
       "n": "Dotty",
@@ -1046,7 +1083,8 @@
       "bad": [],
       "evidence": "韓国ストア掲載レビュー3件（12月1日・2日ほか）。短所は未確認",
       "reviewStatus": "reviewed",
-      "source": "https://apps.apple.com/kr/app/id6839430053"
+      "source": "https://apps.apple.com/kr/app/id6839430053",
+      "addedOrder": 38
     },
     {
       "n": "Flashcards Deluxe",
@@ -1069,7 +1107,8 @@
       "reviewStatus": "reviewed",
       "source": "https://apps.apple.com/us/app/id307840670",
       "reviewSource": "https://apps.apple.com/us/app/id307840670?see-all=reviews",
-      "reviewedAt": "2026-12-13"
+      "reviewedAt": "2026-12-13",
+      "addedOrder": 39
     },
     {
       "n": "Mochi",
@@ -1094,7 +1133,8 @@
       "reviewStatus": "reviewed",
       "source": "https://apps.apple.com/us/app/id1507775056",
       "reviewSource": "https://apps.apple.com/us/app/id1507775056?see-all=reviews",
-      "reviewedAt": "2026-12-13"
+      "reviewedAt": "2026-12-13",
+      "addedOrder": 40
     },
     {
       "n": "Khan Academy",
@@ -1110,7 +1150,8 @@
       "bad": [],
       "evidence": "各国App Storeの公開製品説明・掲載情報（2026-12-13）",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id469863705"
+      "source": "https://apps.apple.com/us/app/id469863705",
+      "addedOrder": 41
     },
     {
       "n": "Lingo Legend",
@@ -1135,7 +1176,8 @@
       "reviewStatus": "reviewed",
       "source": "https://apps.apple.com/us/app/id1559557734",
       "reviewSource": "https://apps.apple.com/us/app/id1559557734?see-all=reviews",
-      "reviewedAt": "2026-12-13"
+      "reviewedAt": "2026-12-13",
+      "addedOrder": 42
     },
     {
       "n": "Imprint",
@@ -1160,7 +1202,8 @@
       "reviewStatus": "reviewed",
       "source": "https://apps.apple.com/us/app/id1482780647",
       "reviewSource": "https://apps.apple.com/us/app/id1482780647?see-all=reviews",
-      "reviewedAt": "2026-12-13"
+      "reviewedAt": "2026-12-13",
+      "addedOrder": 43
     },
     {
       "n": "Forest",
@@ -1176,7 +1219,8 @@
       "bad": [],
       "evidence": "各国App Storeの公開製品説明・掲載情報（2026-12-13）",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id866450515"
+      "source": "https://apps.apple.com/us/app/id866450515",
+      "addedOrder": 44
     },
     {
       "n": "Focus To-Do",
@@ -1192,7 +1236,8 @@
       "bad": [],
       "evidence": "各国App Storeの公開製品説明・掲載情報（2026-12-13）",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id966057213"
+      "source": "https://apps.apple.com/us/app/id966057213",
+      "addedOrder": 45
     },
     {
       "n": "Gauth",
@@ -1208,7 +1253,8 @@
       "bad": [],
       "evidence": "各国App Storeの公開製品説明・掲載情報（2026-12-13）",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id1542571008"
+      "source": "https://apps.apple.com/us/app/id1542571008",
+      "addedOrder": 46
     },
     {
       "n": "Beelinguapp",
@@ -1224,7 +1270,8 @@
       "bad": [],
       "evidence": "各国App Storeの公開製品説明・掲載情報（2026-12-13）",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id1225056371"
+      "source": "https://apps.apple.com/us/app/id1225056371",
+      "addedOrder": 47
     },
     {
       "n": "My Study Life",
@@ -1240,7 +1287,8 @@
       "bad": [],
       "evidence": "各国App Storeの公開製品説明・掲載情報（2026-12-13）",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id910639339"
+      "source": "https://apps.apple.com/us/app/id910639339",
+      "addedOrder": 48
     },
     {
       "n": "Lingopie",
@@ -1256,7 +1304,8 @@
       "bad": [],
       "evidence": "各国App Storeの公開製品説明・掲載情報（2026-12-13）",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id1534737981"
+      "source": "https://apps.apple.com/us/app/id1534737981",
+      "addedOrder": 49
     },
     {
       "n": "百词斩",
@@ -1275,7 +1324,8 @@
       "bad": [],
       "evidence": "中国ストア掲載レビュー2件（2018年7月13日、2021年1月17日）。短所は未確認",
       "reviewStatus": "reviewed",
-      "source": "https://apps.apple.com/cn/app/id557545298"
+      "source": "https://apps.apple.com/cn/app/id557545298",
+      "addedOrder": 50
     },
     {
       "n": "不背单词",
@@ -1291,7 +1341,8 @@
       "bad": [],
       "evidence": "各国App Storeの公開製品説明・掲載情報（2026-12-13）",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/cn/app/id698570469"
+      "source": "https://apps.apple.com/cn/app/id698570469",
+      "addedOrder": 51
     },
     {
       "n": "豆包爱学",
@@ -1307,7 +1358,8 @@
       "bad": [],
       "evidence": "各国App Storeの公開製品説明・掲載情報（2026-12-13）",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/cn/app/id6469102455"
+      "source": "https://apps.apple.com/cn/app/id6469102455",
+      "addedOrder": 52
     },
     {
       "n": "Supernova AI Spoken English",
@@ -1323,7 +1375,8 @@
       "bad": [],
       "evidence": "各国App Storeの公開製品説明・掲載情報（2026-12-13）",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/in/app/id6447939054"
+      "source": "https://apps.apple.com/in/app/id6447939054",
+      "addedOrder": 53
     },
     {
       "n": "Stimuler",
@@ -1339,7 +1392,8 @@
       "bad": [],
       "evidence": "各国App Storeの公開製品説明・掲載情報（2026-12-13）",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/in/app/id1627501632"
+      "source": "https://apps.apple.com/in/app/id1627501632",
+      "addedOrder": 54
     },
     {
       "n": "Tenmin",
@@ -1355,7 +1409,8 @@
       "bad": [],
       "evidence": "各国App Storeの公開製品説明・掲載情報（2026-12-13）",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/in/app/id6742799082"
+      "source": "https://apps.apple.com/in/app/id6742799082",
+      "addedOrder": 55
     },
     {
       "n": "Oddi",
@@ -1371,7 +1426,8 @@
       "bad": [],
       "evidence": "各国App Storeの公開製品説明・掲載情報（2026-12-13）",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/br/app/id6833201829"
+      "source": "https://apps.apple.com/br/app/id6833201829",
+      "addedOrder": 56
     },
     {
       "n": "Kiku",
@@ -1387,7 +1443,8 @@
       "bad": [],
       "evidence": "各国App Storeの公開製品説明・掲載情報（2026-12-13）",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/sg/app/id6760329052"
+      "source": "https://apps.apple.com/sg/app/id6760329052",
+      "addedOrder": 57
     },
     {
       "n": "Space: Spaced Repetition",
@@ -1411,7 +1468,8 @@
       "reviewStatus": "reviewed",
       "source": "https://apps.apple.com/us/app/id1546202212",
       "reviewSource": "https://apps.apple.com/us/app/id1546202212?see-all=reviews",
-      "reviewedAt": "2026-12-13"
+      "reviewedAt": "2026-12-13",
+      "addedOrder": 58
     },
     {
       "n": "RemNote",
@@ -1435,7 +1493,8 @@
       "reviewStatus": "reviewed",
       "source": "https://apps.apple.com/us/app/id1545429784",
       "reviewSource": "https://apps.apple.com/us/app/id1545429784?see-all=reviews",
-      "reviewedAt": "2026-12-13"
+      "reviewedAt": "2026-12-13",
+      "addedOrder": 59
     },
     {
       "n": "Noji",
@@ -1458,7 +1517,8 @@
       "reviewStatus": "reviewed",
       "source": "https://apps.apple.com/us/app/id1573585542",
       "reviewSource": "https://apps.apple.com/us/app/id1573585542?see-all=reviews",
-      "reviewedAt": "2026-12-13"
+      "reviewedAt": "2026-12-13",
+      "addedOrder": 60
     },
     {
       "n": "StudyLess",
@@ -1474,7 +1534,8 @@
       "bad": [],
       "evidence": "App Store公開製品説明・掲載情報（2026-12-13確認、評価数は概数を含む）",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id6756468628"
+      "source": "https://apps.apple.com/us/app/id6756468628",
+      "addedOrder": 61
     },
     {
       "n": "Turbolearn",
@@ -1497,7 +1558,8 @@
       "reviewStatus": "reviewed",
       "source": "https://apps.apple.com/us/app/id6502794561",
       "reviewSource": "https://apps.apple.com/us/app/id6502794561?see-all=reviews",
-      "reviewedAt": "2026-12-13"
+      "reviewedAt": "2026-12-13",
+      "addedOrder": 62
     },
     {
       "n": "Headway",
@@ -1513,7 +1575,8 @@
       "bad": [],
       "evidence": "App Store公開製品説明・掲載情報（2026-12-13確認、評価数は概数を含む）",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id1457185832"
+      "source": "https://apps.apple.com/us/app/id1457185832",
+      "addedOrder": 63
     },
     {
       "n": "Blinkist",
@@ -1529,7 +1592,8 @@
       "bad": [],
       "evidence": "App Store公開製品説明・掲載情報（2026-12-13確認、評価数は概数を含む）",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/jp/app/id568839295"
+      "source": "https://apps.apple.com/jp/app/id568839295",
+      "addedOrder": 64
     },
     {
       "n": "Uptime",
@@ -1545,7 +1609,8 @@
       "bad": [],
       "evidence": "App Store公開製品説明・掲載情報（2026-12-13確認、評価数は概数を含む）",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id1505323328"
+      "source": "https://apps.apple.com/us/app/id1505323328",
+      "addedOrder": 65
     },
     {
       "n": "Coconote",
@@ -1566,7 +1631,8 @@
       "reviewStatus": "reviewed",
       "source": "https://apps.apple.com/us/app/id6479320349",
       "reviewSource": "https://apps.apple.com/us/app/id6479320349?see-all=reviews",
-      "reviewedAt": "2026-12-13"
+      "reviewedAt": "2026-12-13",
+      "addedOrder": 66
     },
     {
       "n": "Studley",
@@ -1582,7 +1648,8 @@
       "bad": [],
       "evidence": "App Store公開製品説明・掲載情報（2026-12-13確認、評価数は概数を含む）",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id6744783834"
+      "source": "https://apps.apple.com/us/app/id6744783834",
+      "addedOrder": 67
     },
     {
       "n": "StudyX",
@@ -1598,7 +1665,8 @@
       "bad": [],
       "evidence": "App Store公開製品説明・掲載情報（2026-12-13確認、評価数は概数を含む）",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id1571844479"
+      "source": "https://apps.apple.com/us/app/id1571844479",
+      "addedOrder": 68
     },
     {
       "n": "Studyable",
@@ -1614,7 +1682,8 @@
       "bad": [],
       "evidence": "App Store公開製品説明・掲載情報（2026-12-13確認、評価数は概数を含む）",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id6448214477"
+      "source": "https://apps.apple.com/us/app/id6448214477",
+      "addedOrder": 69
     },
     {
       "n": "유니브 AI",
@@ -1630,7 +1699,8 @@
       "bad": [],
       "evidence": "App Store公開製品説明・掲載情報（2026-12-13確認、評価数は概数を含む）",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/kr/app/id6754797367"
+      "source": "https://apps.apple.com/kr/app/id6754797367",
+      "addedOrder": 70
     },
     {
       "n": "LingoClip",
@@ -1651,7 +1721,8 @@
       "reviewStatus": "reviewed",
       "source": "https://apps.apple.com/us/app/id1192698323",
       "reviewSource": "https://apps.apple.com/us/app/id1192698323?see-all=reviews",
-      "reviewedAt": "2026-12-13"
+      "reviewedAt": "2026-12-13",
+      "addedOrder": 71
     },
     {
       "n": "FluentU",
@@ -1667,7 +1738,8 @@
       "bad": [],
       "evidence": "App Store公開製品説明・掲載情報（2026-12-13確認、評価数は概数を含む）",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id917892175"
+      "source": "https://apps.apple.com/us/app/id917892175",
+      "addedOrder": 72
     },
     {
       "n": "Readle",
@@ -1683,7 +1755,8 @@
       "bad": [],
       "evidence": "App Store公開製品説明・掲載情報（2026-12-13確認、評価数は概数を含む）",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id1574889455"
+      "source": "https://apps.apple.com/us/app/id1574889455",
+      "addedOrder": 73
     },
     {
       "n": "EWA",
@@ -1699,7 +1772,8 @@
       "bad": [],
       "evidence": "App Store公開製品説明・掲載情報（2026-12-13確認、評価数は概数を含む）",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id1200778841"
+      "source": "https://apps.apple.com/us/app/id1200778841",
+      "addedOrder": 74
     },
     {
       "n": "renshuu",
@@ -1723,7 +1797,8 @@
       "reviewStatus": "reviewed",
       "source": "https://apps.apple.com/us/app/id1542730063",
       "reviewSource": "https://apps.apple.com/us/app/id1542730063?see-all=reviews",
-      "reviewedAt": "2026-12-13"
+      "reviewedAt": "2026-12-13",
+      "addedOrder": 75
     },
     {
       "n": "Satori Reader",
@@ -1739,7 +1814,8 @@
       "bad": [],
       "evidence": "App Store公開製品説明・掲載情報（2026-12-13確認、評価数は概数を含む）",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id1382950847"
+      "source": "https://apps.apple.com/us/app/id1382950847",
+      "addedOrder": 76
     },
     {
       "n": "Praktika",
@@ -1755,7 +1831,8 @@
       "bad": [],
       "evidence": "App Store公開製品説明・掲載情報（2026-12-13確認、評価数は概数を含む）",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id1624701477"
+      "source": "https://apps.apple.com/us/app/id1624701477",
+      "addedOrder": 77
     },
     {
       "n": "Jumpspeak",
@@ -1771,7 +1848,8 @@
       "bad": [],
       "evidence": "App Store公開製品説明・掲載情報（2026-12-13確認、評価数は概数を含む）",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id1514709368"
+      "source": "https://apps.apple.com/us/app/id1514709368",
+      "addedOrder": 78
     },
     {
       "n": "Pimsleur",
@@ -1787,7 +1865,8 @@
       "bad": [],
       "evidence": "App Store公開製品説明・掲載情報（2026-12-13確認、評価数は概数を含む）",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id1405735469"
+      "source": "https://apps.apple.com/us/app/id1405735469",
+      "addedOrder": 79
     },
     {
       "n": "HelloTalk",
@@ -1803,7 +1882,8 @@
       "bad": [],
       "evidence": "App Store公開製品説明・掲載情報（2026-12-13確認、評価数は概数を含む）",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id557130558"
+      "source": "https://apps.apple.com/us/app/id557130558",
+      "addedOrder": 80
     },
     {
       "n": "Speechling",
@@ -1819,7 +1899,8 @@
       "bad": [],
       "evidence": "App Store公開製品説明・掲載情報（2026-12-13確認、評価数は概数を含む）",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id1239983313"
+      "source": "https://apps.apple.com/us/app/id1239983313",
+      "addedOrder": 81
     },
     {
       "n": "WordUp",
@@ -1835,7 +1916,8 @@
       "bad": [],
       "evidence": "App Store公開製品説明・掲載情報（2026-12-13確認、評価数は概数を含む）",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id1365078730"
+      "source": "https://apps.apple.com/us/app/id1365078730",
+      "addedOrder": 82
     },
     {
       "n": "刷刷庫",
@@ -1851,7 +1933,8 @@
       "bad": [],
       "evidence": "App Store公開製品説明・掲載情報（2026-12-13確認、評価数は概数を含む）",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/tw/app/id6498889068"
+      "source": "https://apps.apple.com/tw/app/id6498889068",
+      "addedOrder": 83
     },
     {
       "n": "FLIP",
@@ -1867,7 +1950,8 @@
       "bad": [],
       "evidence": "App Store公開製品説明・掲載情報（2026-12-13確認、評価数は概数を含む）",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id1435127190"
+      "source": "https://apps.apple.com/us/app/id1435127190",
+      "addedOrder": 84
     },
     {
       "n": "Focus Friend",
@@ -1888,7 +1972,8 @@
       "reviewStatus": "reviewed",
       "source": "https://apps.apple.com/us/app/id6742278016",
       "reviewSource": "https://apps.apple.com/us/app/id6742278016?see-all=reviews",
-      "reviewedAt": "2026-12-13"
+      "reviewedAt": "2026-12-13",
+      "addedOrder": 85
     },
     {
       "n": "Focuslyst",
@@ -1904,7 +1989,8 @@
       "bad": [],
       "evidence": "App Store公開製品説明・掲載情報（2026-12-13確認、評価数は概数を含む）",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id6809300623"
+      "source": "https://apps.apple.com/us/app/id6809300623",
+      "addedOrder": 86
     },
     {
       "n": "Pomodoro Focus",
@@ -1920,7 +2006,8 @@
       "bad": [],
       "evidence": "App Store公開製品説明・掲載情報（2026-12-13確認、評価数は概数を含む）",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id6450050833"
+      "source": "https://apps.apple.com/us/app/id6450050833",
+      "addedOrder": 87
     },
     {
       "n": "Focus: Pomodoro Study Timer",
@@ -1936,7 +2023,8 @@
       "bad": [],
       "evidence": "App Store公開製品説明・掲載情報（2026-12-13確認、評価数は概数を含む）",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id1387759250"
+      "source": "https://apps.apple.com/us/app/id1387759250",
+      "addedOrder": 88
     },
     {
       "n": "Study With Me: Focus Timer",
@@ -1952,7 +2040,8 @@
       "bad": [],
       "evidence": "App Store公開製品説明・掲載情報（2026-12-13確認、評価数は概数を含む）",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id6768868369"
+      "source": "https://apps.apple.com/us/app/id6768868369",
+      "addedOrder": 89
     },
     {
       "n": "StudyWithMe: Lofi & Timer",
@@ -1968,7 +2057,8 @@
       "bad": [],
       "evidence": "App Store公開製品説明・掲載情報（2026-12-13確認、評価数は概数を含む）",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id6821918905"
+      "source": "https://apps.apple.com/us/app/id6821918905",
+      "addedOrder": 90
     },
     {
       "n": "Goodnotes",
@@ -1984,7 +2074,8 @@
       "bad": [],
       "evidence": "App Store公開製品説明・掲載情報（2026-12-13確認、評価数は概数を含む）",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id1444383602"
+      "source": "https://apps.apple.com/us/app/id1444383602",
+      "addedOrder": 91
     },
     {
       "n": "Notability",
@@ -2000,7 +2091,8 @@
       "bad": [],
       "evidence": "App Store公開製品説明・掲載情報（2026-12-13確認、評価数は概数を含む）",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id360593530"
+      "source": "https://apps.apple.com/us/app/id360593530",
+      "addedOrder": 92
     },
     {
       "n": "Noteful",
@@ -2023,7 +2115,8 @@
       "reviewStatus": "reviewed",
       "source": "https://apps.apple.com/us/app/id1587904334",
       "reviewSource": "https://apps.apple.com/us/app/id1587904334?see-all=reviews",
-      "reviewedAt": "2026-12-13"
+      "reviewedAt": "2026-12-13",
+      "addedOrder": 93
     },
     {
       "n": "Flexcil",
@@ -2039,7 +2132,8 @@
       "bad": [],
       "evidence": "App Store公開製品説明・掲載情報（2026-12-13確認、評価数は概数を含む）",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id1531466462"
+      "source": "https://apps.apple.com/us/app/id1531466462",
+      "addedOrder": 94
     },
     {
       "n": "LiquidText",
@@ -2055,7 +2149,8 @@
       "bad": [],
       "evidence": "App Store公開製品説明・掲載情報（2026-12-13確認、評価数は概数を含む）",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/jp/app/id922765270"
+      "source": "https://apps.apple.com/jp/app/id922765270",
+      "addedOrder": 95
     },
     {
       "n": "Brilliant",
@@ -2076,7 +2171,8 @@
       "reviewStatus": "reviewed",
       "source": "https://apps.apple.com/us/app/id913335252",
       "reviewSource": "https://apps.apple.com/us/app/id913335252?see-all=reviews",
-      "reviewedAt": "2026-12-13"
+      "reviewedAt": "2026-12-13",
+      "addedOrder": 96
     },
     {
       "n": "Photomath",
@@ -2092,7 +2188,8 @@
       "bad": [],
       "evidence": "App Store公開製品説明・掲載情報（2026-12-13確認、評価数は概数を含む）",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id919087726"
+      "source": "https://apps.apple.com/us/app/id919087726",
+      "addedOrder": 97
     },
     {
       "n": "Mimo",
@@ -2108,7 +2205,8 @@
       "bad": [],
       "evidence": "App Store公開製品説明・掲載情報（2026-12-13確認、評価数は概数を含む）",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id1133960732"
+      "source": "https://apps.apple.com/us/app/id1133960732",
+      "addedOrder": 98
     },
     {
       "n": "Sololearn",
@@ -2124,7 +2222,8 @@
       "bad": [],
       "evidence": "App Store公開製品説明・掲載情報（2026-12-13確認、評価数は概数を含む）",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id1210079064"
+      "source": "https://apps.apple.com/us/app/id1210079064",
+      "addedOrder": 99
     },
     {
       "n": "Elevate",
@@ -2140,7 +2239,8 @@
       "bad": [],
       "evidence": "App Store公開製品説明・掲載情報（2026-12-13確認、評価数は概数を含む）",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id875063456"
+      "source": "https://apps.apple.com/us/app/id875063456",
+      "addedOrder": 100
     },
     {
       "n": "Peak",
@@ -2156,7 +2256,8 @@
       "bad": [],
       "evidence": "App Store公開製品説明・掲載情報（2026-12-13確認、評価数は概数を含む）",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id806223188"
+      "source": "https://apps.apple.com/us/app/id806223188",
+      "addedOrder": 101
     },
     {
       "n": "Kahoot!",
@@ -2172,7 +2273,8 @@
       "bad": [],
       "evidence": "App Store公開製品説明・掲載情報（2026-12-13確認、評価数は概数を含む）",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id1131203560"
+      "source": "https://apps.apple.com/us/app/id1131203560",
+      "addedOrder": 102
     },
     {
       "n": "Studyplus",
@@ -2188,7 +2290,8 @@
       "bad": [],
       "evidence": "App Store公開製品説明・掲載情報（2026-12-13確認、評価数は概数を含む）",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/jp/app/id505410049"
+      "source": "https://apps.apple.com/jp/app/id505410049",
+      "addedOrder": 103
     },
     {
       "n": "Wokabulary",
@@ -2208,7 +2311,8 @@
       "reviewStatus": "reviewed",
       "source": "https://apps.apple.com/us/app/id1667619825",
       "reviewSource": "https://apps.apple.com/us/app/id1667619825?see-all=reviews",
-      "reviewedAt": "2026-12-13"
+      "reviewedAt": "2026-12-13",
+      "addedOrder": 104
     },
     {
       "n": "LingoLooper",
@@ -2224,7 +2328,8 @@
       "evidence": "App Store掲載の製品説明。レビュー未調査。2026-12-13閲覧",
       "pricing": "無料＋アプリ内課金",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id1670913076"
+      "source": "https://apps.apple.com/us/app/id1670913076",
+      "addedOrder": 105
     },
     {
       "n": "DuoCards",
@@ -2246,7 +2351,8 @@
       "reviewStatus": "reviewed",
       "source": "https://apps.apple.com/us/app/id1508159917",
       "reviewSource": "https://apps.apple.com/us/app/id1508159917?see-all=reviews",
-      "reviewedAt": "2026-12-13"
+      "reviewedAt": "2026-12-13",
+      "addedOrder": 106
     },
     {
       "n": "Nihongo",
@@ -2267,7 +2373,8 @@
       "reviewStatus": "reviewed",
       "source": "https://apps.apple.com/us/app/id881697245",
       "reviewSource": "https://apps.apple.com/us/app/id881697245?see-all=reviews",
-      "reviewedAt": "2026-12-13"
+      "reviewedAt": "2026-12-13",
+      "addedOrder": 107
     },
     {
       "n": "Learn Japanese!!!",
@@ -2289,7 +2396,8 @@
       "reviewStatus": "reviewed",
       "source": "https://apps.apple.com/us/app/id972910242",
       "reviewSource": "https://apps.apple.com/us/app/id972910242?see-all=reviews",
-      "reviewedAt": "2026-12-13"
+      "reviewedAt": "2026-12-13",
+      "addedOrder": 108
     },
     {
       "n": "Habitica",
@@ -2305,7 +2413,8 @@
       "evidence": "App Store掲載の製品説明。レビュー未調査。2026-12-13閲覧",
       "pricing": "無料＋アプリ内課金",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id994882113"
+      "source": "https://apps.apple.com/us/app/id994882113",
+      "addedOrder": 109
     },
     {
       "n": "Finch",
@@ -2321,7 +2430,8 @@
       "evidence": "App Store掲載の製品説明。レビュー未調査。2026-12-13閲覧",
       "pricing": "無料＋アプリ内課金",
       "reviewStatus": "pending",
-      "source": "https://apps.apple.com/us/app/id1528595748"
+      "source": "https://apps.apple.com/us/app/id1528595748",
+      "addedOrder": 110
     },
     {
       "n": "Facts",
@@ -2343,7 +2453,8 @@
       "reviewStatus": "reviewed",
       "source": "https://apps.apple.com/us/app/id924977069",
       "reviewSource": "https://apps.apple.com/us/app/id924977069?see-all=reviews",
-      "reviewedAt": "2026-12-13"
+      "reviewedAt": "2026-12-13",
+      "addedOrder": 111
     },
     {
       "n": "Nerdish",
@@ -2364,7 +2475,8 @@
       "reviewStatus": "reviewed",
       "source": "https://apps.apple.com/us/app/id1552613187",
       "reviewSource": "https://apps.apple.com/us/app/id1552613187?see-all=reviews",
-      "reviewedAt": "2026-12-13"
+      "reviewedAt": "2026-12-13",
+      "addedOrder": 112
     },
     {
       "n": "Kinnu",
@@ -2387,7 +2499,8 @@
       "reviewStatus": "reviewed",
       "source": "https://apps.apple.com/us/app/id1625333066",
       "reviewSource": "https://apps.apple.com/us/app/id1625333066?see-all=reviews",
-      "reviewedAt": "2026-12-13"
+      "reviewedAt": "2026-12-13",
+      "addedOrder": 113
     },
     {
       "n": "Feyn",
@@ -2411,7 +2524,8 @@
       "reviewStatus": "reviewed",
       "source": "https://apps.apple.com/us/app/id1533923364",
       "reviewSource": "https://apps.apple.com/us/app/id1533923364?see-all=reviews",
-      "reviewedAt": "2026-12-13"
+      "reviewedAt": "2026-12-13",
+      "addedOrder": 114
     },
     {
       "n": "AlgoApp",
@@ -2433,7 +2547,722 @@
       "reviewStatus": "reviewed",
       "source": "https://apps.apple.com/jp/app/id689185915",
       "reviewSource": "https://apps.apple.com/jp/app/id689185915?see-all=reviews",
+      "reviewedAt": "2026-12-13",
+      "addedOrder": 115
+    },
+    {
+      "n": "Kanji Study",
+      "id": "1078107994",
+      "market": "us",
+      "cat": "語学",
+      "rating": 4.7,
+      "count": 7400,
+      "summary": "漢字単体ではなく、実際のJLPT語彙を通して読み方を覚える。書き順の判定や双方向の間隔反復、オフライン学習に対応。",
+      "idea": "語彙の文脈と手書き練習の統合。",
+      "pricing": "無料＋アプリ内課金",
+      "good": [],
+      "bad": [],
+      "evidence": "App Store掲載の製品説明。レビュー未調査。2026-12-13閲覧",
+      "reviewStatus": "pending",
+      "source": "https://apps.apple.com/us/app/id1078107994",
+      "addedOrder": 116,
+      "addedAt": "2026-12-13"
+    },
+    {
+      "n": "Tsurukame",
+      "id": "1367114761",
+      "market": "us",
+      "cat": "語学",
+      "rating": 4.7,
+      "count": 638,
+      "summary": "WaniKaniの漢字・語彙学習をiOSのネイティブアプリで行える。オフラインで復習し、次回の復習件数やレベル進捗を確認できる。",
+      "idea": "既存学習サービスの快適なクライアント。",
+      "pricing": "無料",
+      "good": [],
+      "bad": [],
+      "evidence": "App Store掲載の製品説明。レビュー未調査。2026-12-13閲覧",
+      "reviewStatus": "pending",
+      "source": "https://apps.apple.com/us/app/id1367114761",
+      "addedOrder": 117,
+      "addedAt": "2026-12-13"
+    },
+    {
+      "n": "Flashcards - Spaced Repetition",
+      "id": "1272811862",
+      "market": "us",
+      "cat": "暗記・復習",
+      "rating": 4.6,
+      "count": 114,
+      "summary": "アカウント不要の暗記カード。自分で所有するファイルとして教材を扱い、間隔反復・スワイプ評価・CSV取り込み・iCloud同期に対応。印刷機能などはPro。",
+      "idea": "無料の基本機能と買い切りも選べるProの構成。",
+      "pricing": "無料＋有料Pro（月額・年額・買い切り）",
+      "good": [
+        "無料でカードを作れて編集やシャッフルが簡単、音声入力が便利"
+      ],
+      "bad": [
+        "2018年に間隔反復への要望があった（現在は公式説明で対応を確認）"
+      ],
+      "evidence": "9月10日・2018-11-08の掲載レビュー2件。2026-12-13閲覧",
+      "reviewStatus": "reviewed",
+      "source": "https://apps.apple.com/us/app/id1272811862",
+      "addedOrder": 118,
+      "addedAt": "2026-12-13",
+      "reviewSource": "https://apps.apple.com/us/app/id1272811862?see-all=reviews",
       "reviewedAt": "2026-12-13"
+    },
+    {
+      "n": "Langotalk",
+      "id": "6449473489",
+      "market": "us",
+      "cat": "語学",
+      "rating": 4.6,
+      "count": 1100,
+      "summary": "AI講師と音声や文字で会話し、文法・発音の誤りをその場で修正する。過去の会話で苦手だった表現を記憶し、次の練習に反映する。",
+      "idea": "会話履歴を個別の復習課題へ結び付ける。",
+      "pricing": "無料＋アプリ内課金",
+      "good": [
+        "初中級のスウェーデン語で会話と文法の練習を続けられると評価"
+      ],
+      "bad": [],
+      "evidence": "2025-06-21の掲載レビュー1件。短所未確認。2026-12-13閲覧",
+      "reviewStatus": "reviewed",
+      "source": "https://apps.apple.com/us/app/id6449473489",
+      "addedOrder": 119,
+      "addedAt": "2026-12-13",
+      "reviewSource": "https://apps.apple.com/us/app/id6449473489?see-all=reviews",
+      "reviewedAt": "2026-12-13"
+    },
+    {
+      "n": "DataCamp",
+      "id": "1263413087",
+      "market": "us",
+      "cat": "プログラミング",
+      "rating": 4.8,
+      "count": 4900,
+      "summary": "Python・SQL・RやAI、データ分析を実際の演習・プロジェクトを通じて学ぶ。技術分野に特化した体系的なコースと認定資格も提供。",
+      "idea": "実践課題から資格につながる学習経路。",
+      "pricing": "無料＋アプリ内課金",
+      "good": [],
+      "bad": [],
+      "evidence": "App Store掲載の製品説明。レビュー未調査。2026-12-13閲覧",
+      "reviewStatus": "pending",
+      "source": "https://apps.apple.com/us/app/id1263413087",
+      "addedOrder": 120,
+      "addedAt": "2026-12-13"
+    },
+    {
+      "n": "Enki",
+      "id": "993753145",
+      "market": "us",
+      "cat": "プログラミング",
+      "rating": 4.8,
+      "count": 1100,
+      "summary": "AIやプログラミング、データ分析を短いレッスンと演習で学ぶ。AIコーチの助けを受けながら職種や目標に合うスキルを身につける。",
+      "idea": "短時間の技術学習とAIコーチ。",
+      "pricing": "無料＋アプリ内課金",
+      "good": [],
+      "bad": [],
+      "evidence": "App Store掲載の製品説明。レビュー未調査。2026-12-13閲覧",
+      "reviewStatus": "pending",
+      "source": "https://apps.apple.com/us/app/id993753145",
+      "addedOrder": 121,
+      "addedAt": "2026-12-13"
+    },
+    {
+      "n": "GeoGebra Calculator Suite",
+      "id": "1504416652",
+      "market": "us",
+      "cat": "数学・科学",
+      "rating": 4.2,
+      "count": 62,
+      "summary": "関数や立体図形を描き、スライダーで変数を動かして変化を観察できる数学ツール。微積分・方程式・幾何を一つのアプリで扱う。",
+      "idea": "操作可能な数式図解を教材にする。",
+      "pricing": "無料",
+      "good": [],
+      "bad": [],
+      "evidence": "App Store掲載の製品説明。レビュー未調査。2026-12-13閲覧",
+      "reviewStatus": "pending",
+      "source": "https://apps.apple.com/us/app/id1504416652",
+      "addedOrder": 122,
+      "addedAt": "2026-12-13"
+    },
+    {
+      "n": "Reelly",
+      "id": "6737239036",
+      "market": "us",
+      "cat": "マイクロラーニング",
+      "rating": null,
+      "count": null,
+      "summary": "SNSのように短い知識記事を縦にスクロールするアプリ。横スワイプで同じ記事を詳しく読め、Wikipediaや動画などの元情報にもアクセスできる。",
+      "idea": "縦方向でテーマを切り替え、横方向で深掘りする二軸フィード。",
+      "pricing": "無料＋アプリ内課金",
+      "good": [],
+      "bad": [],
+      "evidence": "App Store掲載の製品説明。レビュー未調査。2026-12-13閲覧",
+      "reviewStatus": "pending",
+      "source": "https://apps.apple.com/us/app/id6737239036",
+      "addedOrder": 123,
+      "addedAt": "2026-12-13"
+    },
+    {
+      "n": "Encode",
+      "id": "1198851756",
+      "market": "us",
+      "cat": "プログラミング",
+      "rating": 4.8,
+      "count": 6400,
+      "summary": "PythonやSQLなどのコードを短い対話型レッスンで学ぶ。アプリ内の実行環境でコードを書き、毎日の学習記録を積み重ねる。",
+      "idea": "教材閲覧と実行環境を一体化。",
+      "pricing": "無料＋アプリ内課金",
+      "good": [],
+      "bad": [],
+      "evidence": "App Store掲載の製品説明。レビュー未調査。2026-12-13閲覧",
+      "reviewStatus": "pending",
+      "source": "https://apps.apple.com/us/app/id1198851756",
+      "addedOrder": 124,
+      "addedAt": "2026-12-13"
+    },
+    {
+      "n": "YVY",
+      "id": "6841629117",
+      "market": "kr",
+      "cat": "集中支援",
+      "rating": null,
+      "count": null,
+      "summary": "休憩を除いた実学習時間を記録し、勉強風景のタイムラプスやSNS共有画像を作る。Plusでは一日の学習目標を達成するまで指定アプリを制限できる。",
+      "idea": "学習目標とアプリ制限、SNS向け記録の連動。",
+      "pricing": "無料＋アプリ内課金",
+      "good": [],
+      "bad": [],
+      "evidence": "App Store掲載の製品説明。レビュー未調査。2026-12-13閲覧",
+      "reviewStatus": "pending",
+      "source": "https://apps.apple.com/kr/app/id6841629117",
+      "addedOrder": 125,
+      "addedAt": "2026-12-13"
+    },
+    {
+      "n": "포커스메이커스",
+      "id": "6797220287",
+      "market": "kr",
+      "cat": "集中支援",
+      "rating": 4.8,
+      "count": 14,
+      "summary": "カメラを用いて集中していた時間を推定し、着席時間との違いを記録する。共同勉強ルーム、タイムラプス、予定管理も備える。",
+      "idea": "学習時間と集中度を分けた指標。カメラ計測の妥当性は未検証。",
+      "pricing": "無料＋アプリ内課金",
+      "good": [],
+      "bad": [],
+      "evidence": "App Store掲載の製品説明。レビュー未調査。2026-12-13閲覧",
+      "reviewStatus": "pending",
+      "source": "https://apps.apple.com/kr/app/id6797220287",
+      "addedOrder": 126,
+      "addedAt": "2026-12-13"
+    },
+    {
+      "n": "열공메이트",
+      "id": "6759892516",
+      "market": "kr",
+      "cat": "学習管理",
+      "rating": 4.9,
+      "count": 9,
+      "summary": "タイマーの完了や中断の少なさから集中度をランク化する韓国の学習プランナー。計画した時間と実際の学習時間を週間表示で比較できる。",
+      "idea": "集中度を報酬や振り返りにつなげる。",
+      "pricing": "無料",
+      "good": [],
+      "bad": [],
+      "evidence": "App Store掲載の製品説明。レビュー未調査。2026-12-13閲覧",
+      "reviewStatus": "pending",
+      "source": "https://apps.apple.com/kr/app/id6759892516",
+      "addedOrder": 127,
+      "addedAt": "2026-12-13"
+    },
+    {
+      "n": "StudyCal",
+      "id": "6785962096",
+      "market": "kr",
+      "cat": "学習管理",
+      "rating": null,
+      "count": null,
+      "summary": "カレンダーの勉強予定をそのまま今日のタスクに変換し、完了すると学習時間を記録。Pro+では未完了予定の一括再配分や試験までの進捗管理に対応。",
+      "idea": "試験期限に向けた未消化タスク再配分。",
+      "pricing": "無料＋アプリ内課金",
+      "good": [],
+      "bad": [],
+      "evidence": "App Store掲載の製品説明。レビュー未調査。2026-12-13閲覧",
+      "reviewStatus": "pending",
+      "source": "https://apps.apple.com/kr/app/id6785962096",
+      "addedOrder": 128,
+      "addedAt": "2026-12-13"
+    },
+    {
+      "n": "Nibble",
+      "id": "6444046612",
+      "market": "us",
+      "cat": "マイクロラーニング",
+      "rating": 4.3,
+      "count": 47000,
+      "summary": "数学・科学・芸術・歴史などを短い対話型レッスンとクイズで学ぶ。10分程度の学習単位で幅広い分野に触れられる。",
+      "idea": "一般知識を読むだけでなく問題として学ぶ。",
+      "pricing": "無料＋アプリ内課金",
+      "good": [],
+      "bad": [],
+      "evidence": "App Store掲載の製品説明。レビュー未調査。2026-12-13閲覧",
+      "reviewStatus": "pending",
+      "source": "https://apps.apple.com/us/app/id6444046612",
+      "addedOrder": 129,
+      "addedAt": "2026-12-13"
+    },
+    {
+      "n": "내공 플래너",
+      "id": "6822979462",
+      "market": "kr",
+      "cat": "学習管理",
+      "rating": null,
+      "count": null,
+      "summary": "科目別のタスクと勉強時間を管理する。学校の時間割や行事を取り込み、同じ学校の生徒や友達との学習時間比較もできる。",
+      "idea": "学校データ連携と科目別タイマー。",
+      "pricing": "無料＋アプリ内課金",
+      "good": [],
+      "bad": [],
+      "evidence": "App Store掲載の製品説明。レビュー未調査。2026-12-13閲覧",
+      "reviewStatus": "pending",
+      "source": "https://apps.apple.com/kr/app/id6822979462",
+      "addedOrder": 130,
+      "addedAt": "2026-12-13"
+    },
+    {
+      "n": "Studex",
+      "id": "6756511240",
+      "market": "kr",
+      "cat": "学習管理",
+      "rating": null,
+      "count": null,
+      "summary": "時間割・宿題・試験範囲をまとめ、試験日までの復習計画を自動作成する。学習時間や成績を記録し、週次PDFレポートを出力できる。",
+      "idea": "試験範囲からの復習計画生成とGPA管理。",
+      "pricing": "無料＋アプリ内課金",
+      "good": [],
+      "bad": [],
+      "evidence": "App Store掲載の製品説明。レビュー未調査。2026-12-13閲覧",
+      "reviewStatus": "pending",
+      "source": "https://apps.apple.com/kr/app/id6756511240",
+      "addedOrder": 131,
+      "addedAt": "2026-12-13"
+    },
+    {
+      "n": "Timeary",
+      "id": "6459738273",
+      "market": "kr",
+      "cat": "学習管理",
+      "rating": null,
+      "count": null,
+      "summary": "科目や学習範囲を記録し、勉強仲間と同じ部屋でタイマーを動かす。公開・非公開の部屋を作って友人と共有できる。",
+      "idea": "友人との共同学習を始める導線。",
+      "pricing": "無料＋アプリ内課金",
+      "good": [],
+      "bad": [],
+      "evidence": "App Store掲載の製品説明。レビュー未調査。2026-12-13閲覧",
+      "reviewStatus": "pending",
+      "source": "https://apps.apple.com/kr/app/id6459738273",
+      "addedOrder": 132,
+      "addedAt": "2026-12-13"
+    },
+    {
+      "n": "Power Planner",
+      "id": "1278178608",
+      "market": "us",
+      "cat": "学習管理",
+      "rating": 4.8,
+      "count": 1700,
+      "summary": "学生向け時間割・課題・試験・成績管理。重み付き成績やGPAの計算に対応し、PCとスマホで同期できる。",
+      "idea": "成績のシミュレーションと買い切りモデル。",
+      "pricing": "無料＋買い切りPremium",
+      "good": [
+        "時間割と課題だけでなく成績管理、仮の点数で必要な最終成績を検討できる点を評価"
+      ],
+      "bad": [],
+      "evidence": "2018-05-30の掲載レビュー1件。短所未確認。2026-12-13閲覧",
+      "reviewStatus": "reviewed",
+      "source": "https://apps.apple.com/us/app/id1278178608",
+      "addedOrder": 133,
+      "addedAt": "2026-12-13",
+      "reviewSource": "https://apps.apple.com/us/app/id1278178608?see-all=reviews",
+      "reviewedAt": "2026-12-13"
+    },
+    {
+      "n": "Humplan",
+      "id": "6827016560",
+      "market": "kr",
+      "cat": "学習管理",
+      "rating": 5,
+      "count": 1,
+      "summary": "学習時間・時間割・予定・メモを一つにまとめる韓国のプランナー。ホームのカードの順序を変えたり、不要な項目を隠したりできる。",
+      "idea": "利用者によるホーム画面の柔軟な構成。",
+      "pricing": "無料",
+      "good": [],
+      "bad": [],
+      "evidence": "App Store掲載の製品説明。レビュー未調査。2026-12-13閲覧",
+      "reviewStatus": "pending",
+      "source": "https://apps.apple.com/kr/app/id6827016560",
+      "addedOrder": 134,
+      "addedAt": "2026-12-13"
+    },
+    {
+      "n": "Todak Time",
+      "id": "6764000666",
+      "market": "kr",
+      "cat": "集中支援",
+      "rating": 4.8,
+      "count": 25,
+      "summary": "科目別の学習タイマー、試験日から逆算するプランナー、アプリ制限を一つにまとめる。広告やランキング競争を避けたい学習者向け。",
+      "idea": "競争に依存しない集中支援。",
+      "pricing": "無料＋アプリ内課金",
+      "good": [],
+      "bad": [],
+      "evidence": "App Store掲載の製品説明。レビュー未調査。2026-12-13閲覧",
+      "reviewStatus": "pending",
+      "source": "https://apps.apple.com/kr/app/id6764000666",
+      "addedOrder": 135,
+      "addedAt": "2026-12-13"
+    },
+    {
+      "n": "Ringotan",
+      "id": "1633001064",
+      "market": "us",
+      "cat": "語学",
+      "rating": 4.9,
+      "count": 579,
+      "summary": "画面上に漢字を書いて練習し、間隔反復によって忘れそうな文字を復習する。読み方だけでなく書く技能に特化している。",
+      "idea": "手書き入力と復習スケジュール。",
+      "pricing": "無料（期間限定との公式案内）",
+      "good": [
+        "複数の漢字アプリを比較した利用者が高評価"
+      ],
+      "bad": [],
+      "evidence": "8月21日の掲載レビュー1件（年表示なし）。短所未確認。2026-12-13閲覧",
+      "reviewStatus": "reviewed",
+      "source": "https://apps.apple.com/us/app/id1633001064",
+      "addedOrder": 136,
+      "addedAt": "2026-12-13",
+      "reviewSource": "https://apps.apple.com/us/app/id1633001064?see-all=reviews",
+      "reviewedAt": "2026-12-13"
+    },
+    {
+      "n": "먼저 플래너",
+      "id": "6835064683",
+      "market": "kr",
+      "cat": "学習管理",
+      "rating": null,
+      "count": null,
+      "summary": "苦手科目を優先する学習プランナー。成績を入力すると弱い科目を先頭に置き、細かい学習計画を一つずつ完了させる。",
+      "idea": "学習者の弱点に基づくタスク優先度。",
+      "pricing": "無料",
+      "good": [],
+      "bad": [],
+      "evidence": "App Store掲載の製品説明。レビュー未調査。2026-12-13閲覧",
+      "reviewStatus": "pending",
+      "source": "https://apps.apple.com/kr/app/id6835064683",
+      "addedOrder": 137,
+      "addedAt": "2026-12-13"
+    },
+    {
+      "n": "Remcard",
+      "id": "6806790101",
+      "market": "us",
+      "cat": "暗記・復習",
+      "rating": null,
+      "count": null,
+      "summary": "完全オフライン・アカウント不要のFSRS暗記アプリ。Ankiの.apkgやCSVの取り込みに対応し、目標保持率と今日の復習数を確認できる。",
+      "idea": "ローカル完結型FSRSとAnki移行。",
+      "pricing": "無料＋アプリ内課金（サブスクなしとの説明）",
+      "good": [],
+      "bad": [],
+      "evidence": "App Store掲載の製品説明。レビュー未調査。2026-12-13閲覧",
+      "reviewStatus": "pending",
+      "source": "https://apps.apple.com/us/app/id6806790101",
+      "addedOrder": 138,
+      "addedAt": "2026-12-13"
+    },
+    {
+      "n": "* FlashCards *",
+      "id": "6752792198",
+      "market": "us",
+      "cat": "暗記・復習",
+      "rating": null,
+      "count": null,
+      "summary": "FSRS 6など複数の復習アルゴリズムをカード箱ごとに選べる。Anki取り込み、試験直前の詰め込みモード、記述式回答などを備える。",
+      "idea": "復習アルゴリズムの交換、試験モードと通常復習の分離。",
+      "pricing": "価格未確認",
+      "good": [],
+      "bad": [],
+      "evidence": "App Store掲載の製品説明。レビュー未調査。2026-12-13閲覧",
+      "reviewStatus": "pending",
+      "source": "https://apps.apple.com/us/app/id6752792198",
+      "addedOrder": 139,
+      "addedAt": "2026-12-13"
+    },
+    {
+      "n": "Griing Voca",
+      "id": "6776935797",
+      "market": "tw",
+      "cat": "暗記・復習",
+      "rating": null,
+      "count": null,
+      "summary": "台湾の英検・TOEIC、日本語JLPT、韓国語TOPIKなどの試験別単語を一つのアプリで復習する。忘却の予測に合わせて再出題する。",
+      "idea": "複数試験の語彙教材を共通の復習基盤で提供。",
+      "pricing": "無料",
+      "good": [],
+      "bad": [],
+      "evidence": "App Store掲載の製品説明。レビュー未調査。2026-12-13閲覧",
+      "reviewStatus": "pending",
+      "source": "https://apps.apple.com/tw/app/id6776935797",
+      "addedOrder": 140,
+      "addedAt": "2026-12-13"
+    },
+    {
+      "n": "Lernkarten - Lernen & Merken",
+      "id": "6817347457",
+      "market": "de",
+      "cat": "暗記・復習",
+      "rating": null,
+      "count": null,
+      "summary": "学校や資格試験の教材を表裏のカードにし、デッキや学習リストに整理する。自分で必要な用語や公式を選んで日々復習する。",
+      "idea": "基本的な自作カード機能のシンプルな設計。",
+      "pricing": "無料＋アプリ内課金",
+      "good": [],
+      "bad": [],
+      "evidence": "App Store掲載の製品説明。レビュー未調査。2026-12-13閲覧",
+      "reviewStatus": "pending",
+      "source": "https://apps.apple.com/de/app/id6817347457",
+      "addedOrder": 141,
+      "addedAt": "2026-12-13"
+    },
+    {
+      "n": "Focus Traveller",
+      "id": "1559730367",
+      "market": "us",
+      "cat": "集中支援",
+      "rating": 4.9,
+      "count": 4100,
+      "summary": "集中するほどキャラクターが山を登るタイマー。最大10人の友達と一緒に旅を進め、季節の背景や音楽を使って集中できる。",
+      "idea": "時間経過を旅の進行に変えるゲーミフィケーション。",
+      "pricing": "無料＋月額または買い切りPro",
+      "good": [],
+      "bad": [],
+      "evidence": "App Store掲載の製品説明。レビュー未調査。2026-12-13閲覧",
+      "reviewStatus": "pending",
+      "source": "https://apps.apple.com/us/app/id1559730367",
+      "addedOrder": 142,
+      "addedAt": "2026-12-13"
+    },
+    {
+      "n": "OutLearn",
+      "id": "1550561105",
+      "market": "de",
+      "cat": "暗記・復習",
+      "rating": 4.9,
+      "count": 31,
+      "summary": "FSRSで日々復習しつつ、試験日までに全カードを学ぶ計画も立てられる。LaTeX・画像穴埋め・Anki取り込みに対応し、Proは買い切り。",
+      "idea": "FSRSと試験期限に応じた学習計画の統合。",
+      "pricing": "無料＋買い切りPro",
+      "good": [
+        "語彙を短時間で覚えるのに役立つという評価"
+      ],
+      "bad": [],
+      "evidence": "2024-04-28の掲載レビュー1件。短所未確認。2026-12-13閲覧",
+      "reviewStatus": "reviewed",
+      "source": "https://apps.apple.com/de/app/id1550561105",
+      "addedOrder": 143,
+      "addedAt": "2026-12-13",
+      "reviewSource": "https://apps.apple.com/de/app/id1550561105?see-all=reviews",
+      "reviewedAt": "2026-12-13"
+    },
+    {
+      "n": "Subjects",
+      "id": "6450539552",
+      "market": "us",
+      "cat": "学習管理",
+      "rating": null,
+      "count": null,
+      "summary": "授業・教室・担当教員を科目ごとに整理し、時間割と宿題を同じ画面から確認する。時間割をPDFで書き出せ、アカウントなしで始められる。",
+      "idea": "科目を中心にした時間割と課題管理。",
+      "pricing": "無料＋アプリ内課金",
+      "good": [],
+      "bad": [],
+      "evidence": "App Store掲載の製品説明。レビュー未調査。2026-12-13閲覧",
+      "reviewStatus": "pending",
+      "source": "https://apps.apple.com/us/app/id6450539552",
+      "addedOrder": 144,
+      "addedAt": "2026-12-13"
+    },
+    {
+      "n": "BrainCell",
+      "id": "6747115684",
+      "market": "de",
+      "cat": "AI学習支援",
+      "rating": 4.4,
+      "count": 5,
+      "summary": "写真・PDF・リンクから暗記カードを生成し、自分の言葉で回答して理解度を確認する。資料の章を認識し、学ぶ範囲を指定できる。",
+      "idea": "資料の構造認識と自由記述式の復習。",
+      "pricing": "無料＋アプリ内課金",
+      "good": [],
+      "bad": [],
+      "evidence": "App Store掲載の製品説明。レビュー未調査。2026-12-13閲覧",
+      "reviewStatus": "pending",
+      "source": "https://apps.apple.com/de/app/id6747115684",
+      "addedOrder": 145,
+      "addedAt": "2026-12-13"
+    },
+    {
+      "n": "WordRocket",
+      "id": "6820157078",
+      "market": "tw",
+      "cat": "試験対策",
+      "rating": 5,
+      "count": 2,
+      "summary": "台湾の大学入試やIELTSの語彙を間隔反復で学ぶ。過去問56回分での出現頻度を単語ごとに示し、頻出順に優先して覚えられる。",
+      "idea": "過去問出現頻度と復習計画の組み合わせ。",
+      "pricing": "無料＋アプリ内課金",
+      "good": [],
+      "bad": [],
+      "evidence": "App Store掲載の製品説明。レビュー未調査。2026-12-13閲覧",
+      "reviewStatus": "pending",
+      "source": "https://apps.apple.com/tw/app/id6820157078",
+      "addedOrder": 146,
+      "addedAt": "2026-12-13"
+    },
+    {
+      "n": "Lerngng",
+      "id": "6837679317",
+      "market": "de",
+      "cat": "AI学習支援",
+      "rating": null,
+      "count": null,
+      "summary": "教科書を撮影して覚えたい箇所を指定するとClaudeがカードを提案する。元画像と生成カードの対応を確認し、内容を編集してから登録できる。",
+      "idea": "AI生成カードの根拠確認と生成費用の透明性。",
+      "pricing": "無料（ストア表示）",
+      "good": [],
+      "bad": [],
+      "evidence": "App Store掲載の製品説明。レビュー未調査。2026-12-13閲覧",
+      "reviewStatus": "pending",
+      "source": "https://apps.apple.com/de/app/id6837679317",
+      "addedOrder": 147,
+      "addedAt": "2026-12-13"
+    },
+    {
+      "n": "Azri",
+      "id": "1625870857",
+      "market": "us",
+      "cat": "暗記・復習",
+      "rating": 4.6,
+      "count": 224,
+      "summary": "ノート・写真・PDFからAIで暗記カードを作成し、FSRSで復習する。目標保持率を自分で設定し、記憶状況を確認できる。",
+      "idea": "目標保持率と教材生成の簡潔な統合。",
+      "pricing": "無料＋アプリ内課金",
+      "good": [],
+      "bad": [],
+      "evidence": "App Store掲載の製品説明。レビュー未調査。2026-12-13閲覧",
+      "reviewStatus": "pending",
+      "source": "https://apps.apple.com/us/app/id1625870857",
+      "addedOrder": 148,
+      "addedAt": "2026-12-13"
+    },
+    {
+      "n": "School Schedule",
+      "id": "6835233215",
+      "market": "us",
+      "cat": "学習管理",
+      "rating": null,
+      "count": null,
+      "summary": "時間割、課題、出席、成績、試験を管理し、科目別ポモドーロも記録できる。iCloudバックアップやQRコードによる時間割共有に対応。",
+      "idea": "出席可能回数と学習計画を一緒に把握する。",
+      "pricing": "価格未確認",
+      "good": [],
+      "bad": [],
+      "evidence": "App Store掲載の製品説明。レビュー未調査。2026-12-13閲覧",
+      "reviewStatus": "pending",
+      "source": "https://apps.apple.com/us/app/id6835233215",
+      "addedOrder": 149,
+      "addedAt": "2026-12-13"
+    },
+    {
+      "n": "單字庫",
+      "id": "6444397780",
+      "market": "tw",
+      "cat": "ゲーミフィケーション",
+      "rating": 4.9,
+      "count": 35000,
+      "summary": "英単語を覚えると果物を育てたりカメを集めたりできる台湾の語彙学習アプリ。試験別単語帳と間隔反復を育成ゲームに組み合わせている。",
+      "idea": "学習報酬の使い道を長期的に維持する。",
+      "pricing": "無料＋アプリ内課金",
+      "good": [
+        "家族で毎日数分ずつ楽しめる",
+        "果樹園やカメの育成が気分転換になる"
+      ],
+      "bad": [
+        "全てのカメを集めた後の余剰報酬の使い道が少ない",
+        "単語画像や活用形の音声・例文を増やしてほしい"
+      ],
+      "evidence": "12月5日・3月24日・9月7日・6月15日の掲載レビュー4件（年表示なし）。2026-12-13閲覧",
+      "reviewStatus": "reviewed",
+      "source": "https://apps.apple.com/tw/app/id6444397780",
+      "addedOrder": 150,
+      "addedAt": "2026-12-13",
+      "reviewSource": "https://apps.apple.com/tw/app/id6444397780?see-all=reviews",
+      "reviewedAt": "2026-12-13"
+    },
+    {
+      "n": "Smart Timetable",
+      "id": "1278473923",
+      "market": "us",
+      "cat": "学習管理",
+      "rating": 4.6,
+      "count": 3500,
+      "summary": "複数週で繰り返す時間割や授業・課題の通知を管理する。Apple Watchやウィジェット、Siri、カレンダーと連携する。",
+      "idea": "複雑な周期の時間割をOS全体から扱う。",
+      "pricing": "無料＋アプリ内課金",
+      "good": [],
+      "bad": [],
+      "evidence": "App Store掲載の製品説明。レビュー未調査。2026-12-13閲覧",
+      "reviewStatus": "pending",
+      "source": "https://apps.apple.com/us/app/id1278473923",
+      "addedOrder": 151,
+      "addedAt": "2026-12-13"
+    },
+    {
+      "n": "Scroll - Daily Microlearning",
+      "id": "6762019627",
+      "market": "us",
+      "cat": "マイクロラーニング",
+      "rating": null,
+      "count": null,
+      "summary": "知識をフィードで読み進め、クイズで確認する短時間学習アプリ。技術やビジネスなどのテーマ別教材や連続学習記録がある。",
+      "idea": "短い学習フィードとクイズの即時フィードバック。",
+      "pricing": "価格未確認",
+      "good": [],
+      "bad": [],
+      "evidence": "App Store掲載の製品説明。レビュー未調査。2026-12-13閲覧",
+      "reviewStatus": "pending",
+      "source": "https://apps.apple.com/us/app/id6762019627",
+      "addedOrder": 152,
+      "addedAt": "2026-12-13"
+    },
+    {
+      "n": "StudSpont",
+      "id": "6836722672",
+      "market": "us",
+      "cat": "暗記・復習",
+      "rating": null,
+      "count": null,
+      "summary": "FSRS 6とSM-2を選べる新しい暗記アプリ。Anki取り込み・HTML/CSSテンプレート・画像穴埋め・学習統計・オフライン復習に加えAI講師を有料提供。",
+      "idea": "高機能な基本復習を無料にしてAI機能を有料化。",
+      "pricing": "無料＋Pro（週額・年額・買い切り）",
+      "good": [],
+      "bad": [],
+      "evidence": "App Store掲載の製品説明。レビュー未調査。2026-12-13閲覧",
+      "reviewStatus": "pending",
+      "source": "https://apps.apple.com/us/app/id6836722672",
+      "addedOrder": 153,
+      "addedAt": "2026-12-13"
     }
   ],
   "chartSources": {
